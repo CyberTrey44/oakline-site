@@ -1,46 +1,14 @@
 {
- "generated_at": "2026-12-30T07:17:17-06:00",
+ "generated_at": "2026-12-30T17:45:05-06:00",
  "totals": {
-  "open_solicitations": 141,
+  "open_solicitations": 137,
   "agencies": 14,
-  "states": 39,
+  "states": 38,
   "awarded_value": 677834.8,
   "contractors_on_file": 1203,
   "contractor_states": 46
  },
  "solicitations": [
-  {
-   "title": "Refractory & Insulation Maintenance JMTC Heat Treat Furnaces, Foundry Melt Furnaces and…",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Army",
-   "due": "2026-12-30",
-   "state": "IL",
-   "lane": "facilities"
-  },
-  {
-   "title": "Vault Sewage and Portable Toilet Services",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Army",
-   "due": "2026-12-30",
-   "state": "WV",
-   "lane": "facilities"
-  },
-  {
-   "title": "Janitorial Services, Recruiting Centers, 5 Locations in Northern MA",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Army",
-   "due": "2026-12-30",
-   "state": "MA",
-   "lane": "facilities"
-  },
-  {
-   "title": "Air Conditioner Repair",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Air Force",
-   "due": "2026-12-30",
-   "state": "GA",
-   "lane": "construction"
-  },
   {
    "title": "Maintenance of the Aircraft Training Facility (ATF) at Plant 42",
    "agency": "Department of Defense",
@@ -488,6 +456,38 @@
    "due": "2027-01-13",
    "state": "NY",
    "lane": "facilities"
+  },
+  {
+   "title": "QPAC PM and ER",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-13",
+   "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Flathead National Forest North Fork Cabin Plowing",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-13",
+   "state": "MT",
+   "lane": "facilities"
+  },
+  {
+   "title": "Hill AFB - Cranes & Hoists Service Contract",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Air Force",
+   "due": "2027-01-13",
+   "state": "UT",
+   "lane": "facilities"
+  },
+  {
+   "title": "Repair Geothermal Pump @ ULSG",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2027-01-13",
+   "state": "",
+   "lane": "construction"
   }
  ],
  "agencies": {
@@ -508,7 +508,7 @@
   "pipeline": [
    {
     "name": "Department of Defense",
-    "count": 72
+    "count": 68
    },
    {
     "name": "Department of the Interior",
