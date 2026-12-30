@@ -1,0 +1,721 @@
+{
+ "generated_at": "2026-12-30T00:41:04-06:00",
+ "totals": {
+  "open_solicitations": 129,
+  "agencies": 14,
+  "states": 38,
+  "awards": 3,
+  "awarded_value": 677834.8,
+  "contractors_on_file": 1203,
+  "contractor_states": 46
+ },
+ "solicitations": [
+  {
+   "title": "Refractory & Insulation Maintenance JMTC Heat Treat Furnaces, Foundry Melt Furnaces and…",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2026-12-30",
+   "state": "IL",
+   "lane": "facilities"
+  },
+  {
+   "title": "Vault Sewage and Portable Toilet Services",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2026-12-30",
+   "state": "WV",
+   "lane": "facilities"
+  },
+  {
+   "title": "Janitorial Services, Recruiting Centers, 5 Locations in Northern MA",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2026-12-30",
+   "state": "MA",
+   "lane": "facilities"
+  },
+  {
+   "title": "MEVE Solid Waste Removal",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2026-12-30",
+   "state": "CO",
+   "lane": "facilities"
+  },
+  {
+   "title": "Air Conditioner Repair",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Air Force",
+   "due": "2026-12-30",
+   "state": "GA",
+   "lane": "construction"
+  },
+  {
+   "title": "Maintenance of the Aircraft Training Facility (ATF) at Plant 42",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Air Force",
+   "due": "2026-12-31",
+   "state": "CA",
+   "lane": "facilities"
+  },
+  {
+   "title": "Jan",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Land Management",
+   "due": "2026-12-31",
+   "state": "CA",
+   "lane": "facilities"
+  },
+  {
+   "title": "SFO Fort Macon Sewage Lift Station and Leach Field Remediation",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2026-12-31",
+   "state": "NC",
+   "lane": "construction"
+  },
+  {
+   "title": "Removal of Navigational aids",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2026-12-31",
+   "state": "FL",
+   "lane": "construction"
+  },
+  {
+   "title": "Electrical Repair-Green River NWR-KY",
+   "agency": "Department of the Interior",
+   "sub_agency": "U.S. Fish and Wildlife Service",
+   "due": "2026-12-31",
+   "state": "KY",
+   "lane": "construction"
+  },
+  {
+   "title": "HVAC Quarterly Maintenance",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Marine Corps",
+   "due": "2027-01-04",
+   "state": "GA",
+   "lane": "construction"
+  },
+  {
+   "title": "VA WNY Backflow Testing (B 4OPT)",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2027-01-04",
+   "state": "NY",
+   "lane": "construction"
+  },
+  {
+   "title": "Custodial Services for MO015",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-04",
+   "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Kootenai NF Supervisors Office Snow Removal",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-04",
+   "state": "MT",
+   "lane": "facilities"
+  },
+  {
+   "title": "Coast Guard Base Miami Beach 100ton crane rental with operator",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2027-01-04",
+   "state": "FL",
+   "lane": "construction"
+  },
+  {
+   "title": "CUP Preventative Maintenance and Repair, NIST, Boulder, CO",
+   "agency": "Department of Commerce",
+   "sub_agency": "",
+   "due": "2027-01-04",
+   "state": "CO",
+   "lane": "facilities"
+  },
+  {
+   "title": "Portable Toilet and Handwashing Station Rentals (Tinian)",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Air Force",
+   "due": "2027-01-04",
+   "state": "MP",
+   "lane": "facilities"
+  },
+  {
+   "title": "Forestry Mulcher for Excavator",
+   "agency": "State of Missouri",
+   "sub_agency": "",
+   "due": "2027-01-05",
+   "state": "MO",
+   "lane": "construction"
+  },
+  {
+   "title": "FY 2027 Walk-In Tree Cooler Repair and System Upgr",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Land Management",
+   "due": "2027-01-05",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "Flathead National Forest North Fork Cabin Plowing",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-05",
+   "state": "MT",
+   "lane": "facilities"
+  },
+  {
+   "title": "Paint Removal and Repainting DOT-107A Flask, Per attachments",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Navy",
+   "due": "2027-01-05",
+   "state": "FL",
+   "lane": "construction"
+  },
+  {
+   "title": "USCGC Chena : Underground ruptured piping repair",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2027-01-05",
+   "state": "KY",
+   "lane": "construction"
+  },
+  {
+   "title": "Bid-Build (BB) Construct LINAC Room & Support Space at Lake Nona",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2027-01-05",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "USCGC OSAGE Underground Piping Repair",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2027-01-05",
+   "state": "PA",
+   "lane": "construction"
+  },
+  {
+   "title": "Quarry Rock",
+   "agency": "State of Missouri",
+   "sub_agency": "",
+   "due": "2027-01-06",
+   "state": "MO",
+   "lane": "logistics"
+  },
+  {
+   "title": "Upgrade Lightning Protection System for Munitions Railheads",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-06",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "Playground Inspection, Maintenance, and Repair for Europe Central, East, and West…",
+   "agency": "Department of Defense",
+   "sub_agency": "Department of Defense Education Activity (DoDEA)",
+   "due": "2027-01-06",
+   "state": "GU",
+   "lane": "construction"
+  },
+  {
+   "title": "IDIQ Recreation Maintenance Services, Mountain Home Project Office",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-06",
+   "state": "AR",
+   "lane": "facilities"
+  },
+  {
+   "title": "Bessey Nursery Seedling Transportation - RFQ",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-06",
+   "state": "NE",
+   "lane": "logistics"
+  },
+  {
+   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Reclamation",
+   "due": "2027-01-06",
+   "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Annual Gardening and Grounds Maintenance Services",
+   "agency": "Department of State",
+   "sub_agency": "",
+   "due": "2027-01-06",
+   "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Eagle RD/Holy Cross RD Janitorial Services",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-07",
+   "state": "CO",
+   "lane": "facilities"
+  },
+  {
+   "title": "B10 HVAC Modernization and boiler Install",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-07",
+   "state": "KS",
+   "lane": "construction"
+  },
+  {
+   "title": "Portable Restroom Trailers (BPA), Barnes ANGB, Westfield, MA",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-07",
+   "state": "MA",
+   "lane": "facilities"
+  },
+  {
+   "title": "Site Prep for New Courtesy Dock - New Courtesy Dock and Rehab of Existing Dock - Lake…",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-07",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "HLCNF Asbestos abatement",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-07",
+   "state": "MT",
+   "lane": "construction"
+  },
+  {
+   "title": "Estes Janitorial Service",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Reclamation",
+   "due": "2027-01-07",
+   "state": "CO",
+   "lane": "facilities"
+  },
+  {
+   "title": "Janitorial Services - Ava",
+   "agency": "State of Missouri",
+   "sub_agency": "",
+   "due": "2027-01-08",
+   "state": "MO",
+   "lane": "facilities"
+  },
+  {
+   "title": "SCIF Computer Raised Floor Tile Replacement",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Air Force",
+   "due": "2027-01-08",
+   "state": "CA",
+   "lane": "construction"
+  },
+  {
+   "title": "Damen Building Dual Sump Pump and Control System",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2027-01-08",
+   "state": "IL",
+   "lane": "construction"
+  },
+  {
+   "title": "Damen Building Vacuum Condensate System Rebuild",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2027-01-08",
+   "state": "IL",
+   "lane": "construction"
+  },
+  {
+   "title": "VA Black Hills Health Care System Solid Waste Removal Solicitation",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2027-01-08",
+   "state": "SD",
+   "lane": "facilities"
+  },
+  {
+   "title": "Condensate Pressure Pump Replacement",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2027-01-09",
+   "state": "CA",
+   "lane": "construction"
+  },
+  {
+   "title": "JBER Range Control Sound System Repair & Upgrade (Record, Newton, Zero, & Grezellka…",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-09",
+   "state": "AK",
+   "lane": "construction"
+  },
+  {
+   "title": "Solid Waste and Recycling Collection Service for City Facilities",
+   "agency": "City of Overland Park, Kansas",
+   "sub_agency": "",
+   "due": "2027-01-11",
+   "state": "KS",
+   "lane": "facilities"
+  },
+  {
+   "title": "Swimming Pool Services",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2027-01-11",
+   "state": "CT",
+   "lane": "facilities"
+  },
+  {
+   "title": "WA-Turnbull NWR-Roof Repair",
+   "agency": "Department of the Interior",
+   "sub_agency": "U.S. Fish and Wildlife Service",
+   "due": "2027-01-11",
+   "state": "WA",
+   "lane": "construction"
+  },
+  {
+   "title": "Kuwait Excess Property Management Services including MHE Maintenance and Custodial…",
+   "agency": "Department of Defense",
+   "sub_agency": "Defense Logistics Agency",
+   "due": "2027-01-11",
+   "state": "",
+   "lane": "logistics"
+  },
+  {
+   "title": "ND001 Custodial 2/15/2027-1/31/2032",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-11",
+   "state": "ND",
+   "lane": "facilities"
+  },
+  {
+   "title": "AR-FWS Holla Bend NWR- Asphalt Repair",
+   "agency": "Department of the Interior",
+   "sub_agency": "U.S. Fish and Wildlife Service",
+   "due": "2027-01-11",
+   "state": "AR",
+   "lane": "construction"
+  },
+  {
+   "title": "Cat Island Vegetation Management",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-11",
+   "state": "WI",
+   "lane": "facilities"
+  },
+  {
+   "title": "Facility Investment Services for Marine Corp Air Station (MCAS) Cherry Point North…",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Navy",
+   "due": "2027-01-11",
+   "state": "NC",
+   "lane": "facilities"
+  },
+  {
+   "title": "Middle Toe Drain Vegetation Removal for Wister Lake Project Office, Wister Lake, Oklahoma",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-11",
+   "state": "OK",
+   "lane": "facilities"
+  },
+  {
+   "title": "BULKHEAD CRANE AND RIGGING John Martin Dam Bent County, Colorado",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-11",
+   "state": "CO",
+   "lane": "construction"
+  },
+  {
+   "title": "Parks Mowing Services",
+   "agency": "City of Blue Springs, Missouri",
+   "sub_agency": "",
+   "due": "2027-01-12",
+   "state": "MO",
+   "lane": "facilities"
+  },
+  {
+   "title": "National Park Service - Nuclear Lake Dam Repairs",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2027-01-12",
+   "state": "NY",
+   "lane": "construction"
+  },
+  {
+   "title": "Oconaluftee Job Corps Education HVAC Replacement",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-12",
+   "state": "NC",
+   "lane": "construction"
+  },
+  {
+   "title": "Repair Split Units @ ULSG",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2027-01-12",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "Tree Removal Services for Public Use Areas at Fort Gibson, OK",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-12",
+   "state": "OK",
+   "lane": "facilities"
+  },
+  {
+   "title": "CANY Provide Pumping of Frontcount",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2027-01-12",
+   "state": "",
+   "lane": "facilities"
+  }
+ ],
+ "agencies": {
+  "awarded_by": [
+   {
+    "name": "Department of the Interior",
+    "unit": "National Park Service"
+   },
+   {
+    "name": "U.S. Air Force",
+    "unit": "Air Force Sustainment Center"
+   },
+   {
+    "name": "U.S. Navy",
+    "unit": "Naval Research Laboratory"
+   }
+  ],
+  "pipeline": [
+   {
+    "name": "Department of Defense",
+    "count": 65
+   },
+   {
+    "name": "Department of the Interior",
+    "count": 20
+   },
+   {
+    "name": "Department of Agriculture",
+    "count": 11
+   },
+   {
+    "name": "Department of Veterans Affairs",
+    "count": 10
+   },
+   {
+    "name": "Department of Homeland Security",
+    "count": 6
+   },
+   {
+    "name": "General Services Administration",
+    "count": 3
+   },
+   {
+    "name": "Department of State",
+    "count": 2
+   },
+   {
+    "name": "Department of Transportation",
+    "count": 2
+   },
+   {
+    "name": "Library of Congress",
+    "count": 2
+   },
+   {
+    "name": "Department of Commerce",
+    "count": 1
+   },
+   {
+    "name": "Department of the Treasury",
+    "count": 1
+   }
+  ],
+  "local": [
+   "State of Missouri",
+   "City of Overland Park, Kansas",
+   "City of Blue Springs, Missouri"
+  ]
+ },
+ "wins": [
+  {
+   "contract_number": "140D0427P0369",
+   "title": "Iwo Jima Memorial Walkway Light Installation",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "award_value": 40422.0,
+   "pop_start": "2026-10-27",
+   "pop_end": "2027-01-30",
+   "place": "Arlington, VA",
+   "naics_code": "238210",
+   "blurb": "Installation of walkway lighting at the U.S. Marine Corps War Memorial in Arlington, Virginia, for the National Park Service, awarded through the Interior Business Center."
+  },
+  {
+   "contract_number": "FA822227CB002",
+   "title": "Winter Snow and Ice Removal, 309th Software Engineering Group",
+   "agency": "U.S. Air Force",
+   "sub_agency": "Air Force Sustainment Center",
+   "award_value": 125000.0,
+   "pop_start": "2026-11-01",
+   "pop_end": "2027-03-31",
+   "place": "Hill Air Force Base, UT",
+   "naics_code": "561730",
+   "blurb": "Snow and ice removal for sidewalks and building entrances across 17 buildings at Hill Air Force Base, Utah: a base winter plus four option winters, performed to the Service Contract Act."
+  },
+  {
+   "contract_number": "N0017327P1905",
+   "title": "Air Compressor Relocation, Building 65",
+   "agency": "U.S. Navy",
+   "sub_agency": "Naval Research Laboratory",
+   "award_value": 512412.8,
+   "pop_start": "2026-11-20",
+   "pop_end": "2027-03-05",
+   "place": "Washington, DC",
+   "naics_code": "238210",
+   "blurb": "Relocation of two industrial air compressors from Building 65 into a new purpose-built equipment enclosure at the Naval Research Laboratory: structure, electrical, plumbing, rigging and fire-alarm extension under one firm-fixed-price contract."
+  }
+ ],
+ "naics": {
+  "primary": "561210",
+  "count": 23,
+  "lanes": [
+   {
+    "key": "construction",
+    "label": "Construction & Trades",
+    "codes": [
+     {
+      "code": "236220",
+      "title": "Commercial and Institutional Building Construction"
+     },
+     {
+      "code": "237110",
+      "title": "Water and Sewer Line and Related Structures Construction"
+     },
+     {
+      "code": "237310",
+      "title": "Highway, Street, and Bridge Construction"
+     },
+     {
+      "code": "237990",
+      "title": "Other Heavy and Civil Engineering Construction"
+     },
+     {
+      "code": "238110",
+      "title": "Poured Concrete Foundation and Structure Contractors"
+     },
+     {
+      "code": "238140",
+      "title": "Masonry Contractors"
+     },
+     {
+      "code": "238160",
+      "title": "Roofing Contractors"
+     },
+     {
+      "code": "238210",
+      "title": "Electrical Contractors and Other Wiring Installation Contractors"
+     },
+     {
+      "code": "238220",
+      "title": "Plumbing, Heating, and Air-Conditioning Contractors"
+     },
+     {
+      "code": "238320",
+      "title": "Painting and Wall Covering Contractors"
+     },
+     {
+      "code": "238330",
+      "title": "Flooring Contractors"
+     },
+     {
+      "code": "238910",
+      "title": "Site Preparation Contractors"
+     },
+     {
+      "code": "238990",
+      "title": "All Other Specialty Trade Contractors"
+     }
+    ]
+   },
+   {
+    "key": "facilities",
+    "label": "Facilities & Route Services",
+    "codes": [
+     {
+      "code": "561210",
+      "title": "Facilities Support Services"
+     },
+     {
+      "code": "561720",
+      "title": "Janitorial Services"
+     },
+     {
+      "code": "561730",
+      "title": "Landscaping Services"
+     },
+     {
+      "code": "561790",
+      "title": "Other Services to Buildings and Dwellings"
+     },
+     {
+      "code": "562111",
+      "title": "Solid Waste Collection"
+     },
+     {
+      "code": "562991",
+      "title": "Septic Tank and Related Services"
+     },
+     {
+      "code": "811310",
+      "title": "Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance"
+     }
+    ]
+   },
+   {
+    "key": "logistics",
+    "label": "Logistics & Freight",
+    "codes": [
+     {
+      "code": "484230",
+      "title": "Specialized Freight (except Used Goods) Trucking, Long-Distance"
+     },
+     {
+      "code": "488510",
+      "title": "Freight Transportation Arrangement"
+     },
+     {
+      "code": "493110",
+      "title": "General Warehousing and Storage"
+     }
+    ]
+   }
+  ]
+ },
+ "sam": {
+  "status": "Active",
+  "expires": "2027-10-23",
+  "uei": "ERZJQ9KLY2D1",
+  "cage": "15XH9"
+ }
+}
