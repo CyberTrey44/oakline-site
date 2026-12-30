@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oakline Capital Partners — Federal Prime Contractor | Kansas City</title>
-  <meta name="description" content="Oakline Capital Partners is a SAM-registered federal prime contractor headquartered in the Kansas City metro. We win government work and deliver it through qualified local contractors. Three federal awards. 23 NAICS codes. Join the contractor network.">
+  <title>Oakline Capital Partners — Federal Contractor | Kansas City</title>
+  <meta name="description" content="Oakline Capital Partners is a SAM-registered, AI-native federal contractor providing construction and facility maintenance management for the federal government. We win the work and deliver it through qualified local contractors. 23 NAICS codes. Join the contractor network.">
   <link rel="canonical" href="https://oaklinecapitalp.com/">
   <meta property="og:title" content="Oakline Capital Partners — Federal work, delivered by local contractors">
-  <meta property="og:description" content="SAM-registered federal prime contractor. We find and win government work; qualified local contractors perform it. See what we are bidding right now.">
+  <meta property="og:description" content="SAM-registered, AI-native federal contractor. Construction and facility maintenance management for the federal government, delivered through qualified local contractors. See what we are bidding right now.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oaklinecapitalp.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,6 +25,8 @@
       --red-light: #FBEEF1;
       --bg: #FFFFFF;
       --bg-2: #F4F6FA;
+      --veil-white: rgba(255,255,255,0.5);   /* light sections let the flag show through */
+      --veil-tint: rgba(244,246,250,0.55);
       --text: #121826;
       --muted: #4A5568;
       --muted-2: #6B7280;
@@ -50,6 +52,10 @@
     button { font-family: inherit; }
     .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
+    /* ─── Flag backdrop: fixed, faint, behind every light section ── */
+    .flag-bg { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; opacity: 0.12; pointer-events: none; }
+    @media print { .flag-bg { display: none; } }
+
     /* ─── Layout primitives ─────────────────────────────── */
     .container { max-width: var(--maxw); margin: 0 auto; padding: 0 48px; }
     section { padding: 96px 0; }
@@ -57,6 +63,7 @@
     .eyebrow::before { content: ''; display: block; width: 22px; height: 2px; background: var(--red); }
     .h2 { font-family: var(--serif); font-size: 40px; font-weight: 700; line-height: 1.18; letter-spacing: -0.01em; color: var(--text); margin-bottom: 14px; }
     .lede { font-size: 18px; color: var(--muted); max-width: 640px; line-height: 1.7; margin-bottom: 48px; }
+    .lede strong { color: var(--navy); font-weight: 700; }
     .dark { background: var(--navy); color: var(--on-dark); }
     .dark .h2 { color: var(--on-dark-strong); }
     .dark .lede { color: var(--on-dark); }
@@ -100,11 +107,12 @@
     .mobile-menu a:last-child { border-bottom: none; }
 
     /* ─── Hero ──────────────────────────────────────────── */
-    #hero { margin-top: var(--nav-h); background: linear-gradient(180deg, #fff 0%, var(--bg-2) 100%); position: relative; overflow: hidden; }
-    #hero::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(28,46,106,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(28,46,106,0.045) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(180deg, rgba(0,0,0,0.9), transparent 85%); -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.9), transparent 85%); pointer-events: none; }
+    #hero { margin-top: var(--nav-h); background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.3) 100%); position: relative; overflow: hidden; }
     .hero-grid { position: relative; display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 56px; align-items: center; padding: 88px 0 80px; }
     .cred-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
-    .cred { display: inline-flex; align-items: center; gap: 7px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy-brand); background: #fff; border: 1px solid var(--border); padding: 6px 11px; border-radius: 999px; }
+    .cred { display: inline-flex; align-items: center; gap: 7px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy-brand); background: rgba(255,255,255,0.92); border: 1px solid var(--border); padding: 6px 11px; border-radius: 999px; }
+    .cred.ai { color: var(--navy); border-color: #B9C6E0; background: var(--blue-light); }
+    .cred.ai::before { content: ''; width: 7px; height: 7px; border-radius: 2px; background: var(--navy-brand); transform: rotate(45deg); }
     .cred .dot { width: 7px; height: 7px; border-radius: 50%; background: #1E9E5A; box-shadow: 0 0 0 3px rgba(30,158,90,0.18); }
     .cred.red { color: var(--red); border-color: #F2B8C6; background: var(--red-light); }
     .hero h1 { font-family: var(--serif); font-size: 56px; font-weight: 900; line-height: 1.08; letter-spacing: -0.02em; color: var(--navy); margin-bottom: 22px; }
@@ -152,7 +160,7 @@
     .ticker-link:hover { background: var(--red-dark); }
 
     /* ─── Stats band ────────────────────────────────────── */
-    #stats { padding: 0; background: #fff; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); }
+    #stats { padding: 0; background: var(--veil-white); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); }
     .stats-grid { display: grid; grid-template-columns: repeat(6, 1fr); }
     .stat { padding: 30px 22px; border-right: 1px solid var(--border-light); }
     .stat:last-child { border-right: none; }
@@ -160,8 +168,8 @@
     .stat-num sup { font-size: 18px; vertical-align: top; color: var(--red); }
     .stat-label { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-2); }
 
-    /* ─── Awarded-by band ───────────────────────────────── */
-    #awarded-by { padding: 40px 0; background: var(--navy-brand); color: #fff; }
+    /* ─── Customers band ────────────────────────────────── */
+    #customers { padding: 40px 0; background: var(--navy-brand); color: #fff; }
     .awarded-row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 20px 40px; }
     .awarded-label { font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--on-dark-faint); }
     .seal { display: flex; align-items: center; gap: 14px; }
@@ -170,31 +178,30 @@
     .seal-name { font-family: var(--serif); font-size: 17px; font-weight: 700; color: #fff; line-height: 1.2; }
     .seal-unit { font-size: 12px; color: var(--on-dark); margin-top: 2px; }
 
-    /* ─── Wins ──────────────────────────────────────────── */
-    .wins-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-    .win { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--navy-brand); border-radius: var(--radius); padding: 28px 26px 26px; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform 0.25s, box-shadow 0.25s; }
-    .win:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-    .win:nth-child(2) { border-top-color: var(--red); }
-    .win-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-    .win-contract { font-family: var(--mono); font-size: 12.5px; color: var(--muted); letter-spacing: 0.04em; }
-    .badge-prime { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy-brand); background: var(--blue-light); padding: 4px 8px; border-radius: 3px; white-space: nowrap; }
-    .win-agency { font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
-    .win-title { font-family: var(--serif); font-size: 20px; font-weight: 700; line-height: 1.3; color: var(--text); margin-bottom: 14px; }
-    .win-value { font-family: var(--serif); font-size: 32px; font-weight: 700; color: var(--navy); letter-spacing: -0.02em; margin-bottom: 14px; font-variant-numeric: tabular-nums; }
-    .win-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; font-size: 13px; margin-bottom: 16px; padding: 14px 0; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); }
-    .win-meta span { display: block; color: var(--muted-2); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
-    .win-meta b { font-weight: 600; color: var(--text); }
-    .win-blurb { font-size: 14px; color: var(--muted); line-height: 1.65; }
+    /* ─── Federal experience (departments, not contracts) ── */
+    #experience { background: var(--veil-white); }
+    .exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .exp { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--navy-brand); border-radius: var(--radius); padding: 26px 26px 24px; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform 0.25s, box-shadow 0.25s; }
+    .exp:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    .exp:nth-child(2) { border-top-color: var(--red); }
+    .exp-dept { display: flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+    .exp-dept::before { content: '\2605'; font-size: 12px; }
+    .exp-agency { font-family: var(--serif); font-size: 22px; font-weight: 700; line-height: 1.25; color: var(--text); margin-bottom: 4px; }
+    .exp-unit { font-size: 14px; color: var(--muted); }
+    .exp-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border-light); }
+    .exp-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy-brand); background: var(--blue-light); padding: 4px 9px; border-radius: 3px; }
+    .exp-tag.place { font-size: 12.5px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); background: var(--bg-2); }
+    .exp-work { font-size: 14px; color: var(--muted); line-height: 1.65; }
     .footnote { margin-top: 28px; font-size: 13px; color: var(--muted-2); }
 
     /* ─── Agencies ──────────────────────────────────────── */
-    #agencies { background: var(--bg-2); border-top: 1px solid var(--border-light); }
+    #agencies { background: var(--veil-tint); border-top: 1px solid var(--border-light); }
     .agency-tier { margin-bottom: 40px; }
     .tier-label { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--navy-brand); margin-bottom: 16px; }
     .tier-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
     .agency-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     .agency { background: #fff; border: 1px solid var(--border); border-left: 3px solid var(--navy-brand); border-radius: var(--radius); padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 64px; }
-    .agency.awarded { border-left-color: var(--red); }
+    .agency.customer { border-left-color: var(--red); }
     .agency-name { font-size: 14px; font-weight: 600; color: var(--text); line-height: 1.3; }
     .agency-unit { display: block; font-size: 12px; font-weight: 400; color: var(--muted-2); margin-top: 2px; }
     .agency-count { font-size: 11px; font-weight: 700; color: var(--navy-brand); background: var(--blue-light); padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
@@ -209,15 +216,18 @@
     .step-num { font-family: var(--serif); font-size: 30px; font-weight: 700; color: var(--red); opacity: 0.55; line-height: 1; margin-bottom: 12px; }
     .step-title { font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
     .step-desc { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
-    .how { background: var(--navy); color: #fff; border-radius: 6px; padding: 36px 40px; display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start; }
-    .how-title { font-family: var(--serif); font-size: 24px; font-weight: 700; line-height: 1.3; }
+    .how { background: var(--navy); color: #fff; border-radius: 6px; padding: 40px 44px; display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: start; position: relative; overflow: hidden; }
+    .how::after { content: ''; position: absolute; top: -140px; right: -140px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(46,95,163,0.45), transparent 68%); pointer-events: none; }
+    .how-title { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.3; position: relative; z-index: 1; }
     .how-title small { display: block; font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FF8FA6; margin-bottom: 10px; }
-    .how-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 32px; }
+    .how-sub { font-family: var(--sans); font-size: 14.5px; font-weight: 400; color: var(--on-dark); line-height: 1.7; margin-top: 16px; }
+    .how-sub strong { color: #fff; font-weight: 600; }
+    .how-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 32px; position: relative; z-index: 1; }
     .how-item strong { display: block; font-size: 15px; color: #fff; font-weight: 600; margin-bottom: 4px; }
     .how-item span { font-size: 13.5px; color: var(--on-dark); line-height: 1.6; }
 
     /* ─── Capabilities / NAICS ──────────────────────────── */
-    #capabilities { background: var(--bg-2); border-top: 1px solid var(--border-light); }
+    #capabilities { background: var(--veil-tint); border-top: 1px solid var(--border-light); }
     .cap-grid { display: grid; grid-template-columns: 400px 1fr; gap: 48px; align-items: start; }
     .entity { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
     .entity-head { background: var(--navy-brand); color: #fff; padding: 14px 20px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
@@ -286,7 +296,7 @@
     .honeypot { display: none !important; }
 
     /* ─── Logistics ─────────────────────────────────────── */
-    #logistics { background: #fff; }
+    #logistics { background: var(--veil-white); }
     .log-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
     .log-card { background: var(--bg-2); border: 1px solid var(--border); border-left: 4px solid var(--navy-brand); border-radius: var(--radius); padding: 36px; }
     .log-card h3 { font-family: var(--serif); font-size: 26px; font-weight: 700; color: var(--text); margin-bottom: 14px; line-height: 1.25; }
@@ -301,7 +311,7 @@
     .log-point span { font-size: 14px; color: var(--muted); line-height: 1.6; }
 
     /* ─── Contact ───────────────────────────────────────── */
-    #contact { background: var(--bg-2); border-top: 1px solid var(--border-light); }
+    #contact { background: var(--veil-tint); border-top: 1px solid var(--border-light); }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
     .contact-info h3 { font-family: var(--serif); font-size: 30px; font-weight: 700; color: var(--navy); line-height: 1.25; margin-bottom: 22px; }
     .contact-block { padding: 18px 0; border-bottom: 1px solid var(--border); }
@@ -330,7 +340,7 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .reveal { opacity: 1; transform: none; transition: none; }
-      .slide, .btn, .win { transition: none !important; }
+      .slide, .btn, .exp { transition: none !important; }
       .live-dot { animation: none; }
     }
 
@@ -341,7 +351,7 @@
       .stat:nth-child(n+4) { border-top: 1px solid var(--border-light); }
       .agency-grid { grid-template-columns: repeat(3, 1fr); }
       .cap-grid { grid-template-columns: 1fr; }
-      .wins-grid { grid-template-columns: 1fr; max-width: 640px; }
+      .exp-grid { grid-template-columns: 1fr; max-width: 640px; }
     }
     @media (max-width: 900px) {
       .container { padding: 0 24px; }
@@ -381,6 +391,64 @@
   </style>
 </head>
 <body>
+<svg class="flag-bg" viewBox="0 0 1900 1000" preserveAspectRatio="xMinYMin slice" aria-hidden="true" focusable="false">
+  <defs><path id="fstar" d="M0.0,-30.0 L6.7,-9.3 L28.5,-9.3 L10.9,3.5 L17.6,24.3 L0.0,11.5 L-17.6,24.3 L-10.9,3.5 L-28.5,-9.3 L-6.7,-9.3 Z" fill="#fff"/></defs>
+  <rect width="1900" height="1000" fill="#fff"/>
+  <g fill="#B31942"><rect y="0.00" width="1900" height="77.52"/><rect y="153.85" width="1900" height="77.52"/><rect y="307.69" width="1900" height="77.52"/><rect y="461.54" width="1900" height="77.52"/><rect y="615.38" width="1900" height="77.52"/><rect y="769.23" width="1900" height="77.52"/><rect y="923.08" width="1900" height="77.52"/></g>
+  <rect width="760" height="538.46" fill="#0A3161"/>
+  <g>
+    <use href="#fstar" x="63.33" y="53.85"/>
+    <use href="#fstar" x="190.00" y="53.85"/>
+    <use href="#fstar" x="316.67" y="53.85"/>
+    <use href="#fstar" x="443.33" y="53.85"/>
+    <use href="#fstar" x="570.00" y="53.85"/>
+    <use href="#fstar" x="696.67" y="53.85"/>
+    <use href="#fstar" x="126.67" y="107.69"/>
+    <use href="#fstar" x="253.33" y="107.69"/>
+    <use href="#fstar" x="380.00" y="107.69"/>
+    <use href="#fstar" x="506.67" y="107.69"/>
+    <use href="#fstar" x="633.33" y="107.69"/>
+    <use href="#fstar" x="63.33" y="161.54"/>
+    <use href="#fstar" x="190.00" y="161.54"/>
+    <use href="#fstar" x="316.67" y="161.54"/>
+    <use href="#fstar" x="443.33" y="161.54"/>
+    <use href="#fstar" x="570.00" y="161.54"/>
+    <use href="#fstar" x="696.67" y="161.54"/>
+    <use href="#fstar" x="126.67" y="215.38"/>
+    <use href="#fstar" x="253.33" y="215.38"/>
+    <use href="#fstar" x="380.00" y="215.38"/>
+    <use href="#fstar" x="506.67" y="215.38"/>
+    <use href="#fstar" x="633.33" y="215.38"/>
+    <use href="#fstar" x="63.33" y="269.23"/>
+    <use href="#fstar" x="190.00" y="269.23"/>
+    <use href="#fstar" x="316.67" y="269.23"/>
+    <use href="#fstar" x="443.33" y="269.23"/>
+    <use href="#fstar" x="570.00" y="269.23"/>
+    <use href="#fstar" x="696.67" y="269.23"/>
+    <use href="#fstar" x="126.67" y="323.08"/>
+    <use href="#fstar" x="253.33" y="323.08"/>
+    <use href="#fstar" x="380.00" y="323.08"/>
+    <use href="#fstar" x="506.67" y="323.08"/>
+    <use href="#fstar" x="633.33" y="323.08"/>
+    <use href="#fstar" x="63.33" y="376.92"/>
+    <use href="#fstar" x="190.00" y="376.92"/>
+    <use href="#fstar" x="316.67" y="376.92"/>
+    <use href="#fstar" x="443.33" y="376.92"/>
+    <use href="#fstar" x="570.00" y="376.92"/>
+    <use href="#fstar" x="696.67" y="376.92"/>
+    <use href="#fstar" x="126.67" y="430.77"/>
+    <use href="#fstar" x="253.33" y="430.77"/>
+    <use href="#fstar" x="380.00" y="430.77"/>
+    <use href="#fstar" x="506.67" y="430.77"/>
+    <use href="#fstar" x="633.33" y="430.77"/>
+    <use href="#fstar" x="63.33" y="484.61"/>
+    <use href="#fstar" x="190.00" y="484.61"/>
+    <use href="#fstar" x="316.67" y="484.61"/>
+    <use href="#fstar" x="443.33" y="484.61"/>
+    <use href="#fstar" x="570.00" y="484.61"/>
+    <use href="#fstar" x="696.67" y="484.61"/>
+  </g>
+</svg>
 
 <nav class="top" aria-label="Primary">
   <a href="#top" class="brand" aria-label="Oakline Capital Partners home">
@@ -396,7 +464,7 @@
   </a>
   <ul class="nav-links">
     <li><a href="#contracting">Contracting</a></li>
-    <li><a href="#wins">Our Wins</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#capabilities">Capabilities</a></li>
     <li><a href="#contractors">Contractors</a></li>
     <li><a href="#logistics">Logistics</a></li>
@@ -409,7 +477,7 @@
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="#contracting">Government Contracting</a>
-  <a href="#wins">Our Wins</a>
+  <a href="#experience">Federal Experience</a>
   <a href="#capabilities">Capabilities &amp; NAICS</a>
   <a href="#contractors">Join the Contractor Network</a>
   <a href="#logistics">Commercial Logistics</a>
@@ -424,22 +492,23 @@
   <div class="container hero-grid">
     <div>
       <div class="cred-row">
-        <span class="cred red">Federal Prime Contractor</span>
+        <span class="cred red">Federal Contractor</span>
         <span class="cred"><span class="dot" aria-hidden="true"></span> SAM.gov Active</span>
+        <span class="cred ai">AI-Native</span>
         <span class="cred">UEI ERZJQ9KLY2D1</span>
         <span class="cred">CAGE 15XH9</span>
       </div>
       <h1>Federal work,<br>delivered by <em>local</em> contractors.</h1>
-      <p class="hero-sub">Oakline Capital Partners is a project-manager prime contractor. <strong>We find, win and administer government contracts</strong> across the United States, and qualified trade contractors in each community perform the work. Three federal awards since October 2026, and more on the board every day.</p>
+      <p class="hero-sub">Oakline Capital Partners is a federal contractor providing <strong>construction and facility maintenance management for the federal government</strong>. We act as the project manager for the federal government: we find, win and administer each contract, and qualified trade contractors in the community where the work sits perform it.</p>
       <div class="hero-ctas">
         <a href="#contractors" class="btn btn-red">Join the Contractor Network</a>
         <a href="#contracting" class="btn btn-outline">Work With Oakline</a>
       </div>
       <div class="hero-trust" id="hero-trust">
-        <span class="label">Awarded by</span>
-        <span>U.S. Navy</span><span class="sep"></span>
+        <span class="label">Doing business with</span>
         <span>U.S. Air Force</span><span class="sep"></span>
-        <span>Department of the Interior</span>
+        <span>U.S. Navy</span><span class="sep"></span>
+        <span>National Park Service</span>
       </div>
     </div>
 
@@ -479,34 +548,34 @@
       <div class="stat"><div class="stat-num" data-stat="open_solicitations">—</div><div class="stat-label">Open solicitations</div></div>
       <div class="stat"><div class="stat-num" data-stat="agencies">—</div><div class="stat-label">Agencies in pipeline</div></div>
       <div class="stat"><div class="stat-num" data-stat="states">—</div><div class="stat-label">States</div></div>
-      <div class="stat"><div class="stat-num" data-stat="awards">—</div><div class="stat-label">Federal awards</div></div>
-      <div class="stat"><div class="stat-num" data-stat="awarded_value" data-format="money">—</div><div class="stat-label">Awarded to date</div></div>
+      <div class="stat"><div class="stat-num" data-stat="awarded_value" data-format="money-plus">—</div><div class="stat-label">Federal awards to date</div></div>
+      <div class="stat"><div class="stat-num" data-stat="naics_count">—</div><div class="stat-label">NAICS codes</div></div>
       <div class="stat"><div class="stat-num" data-stat="contractors_on_file" data-format="plus">—</div><div class="stat-label">Contractors on file</div></div>
     </div>
   </div>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════
-     AWARDED-BY BAND
+     CUSTOMERS BAND
 ═══════════════════════════════════════════════════════ -->
-<div id="awarded-by">
+<div id="customers">
   <div class="container">
-    <div class="awarded-row" id="awarded-row">
-      <span class="awarded-label">Awarded by</span>
+    <div class="awarded-row" id="customers-row">
+      <span class="awarded-label">Doing business with</span>
     </div>
   </div>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════
-     OUR WINS
+     FEDERAL EXPERIENCE
 ═══════════════════════════════════════════════════════ -->
-<section id="wins">
+<section id="experience">
   <div class="container">
-    <div class="eyebrow">Performance Record</div>
-    <h2 class="h2">Three federal prime awards since October 2026.</h2>
-    <p class="lede">Every award is firm-fixed-price, won in open competition, and performed by a qualified local contractor under Oakline's management. Values are as published in the federal award record.</p>
-    <div class="wins-grid reveal" id="wins-grid"></div>
-    <p class="footnote">Award values as recorded in the Federal Procurement Data System (FPDS). Contracts performed by Oakline Capital Partners LLC as prime contractor, UEI ERZJQ9KLY2D1.</p>
+    <div class="eyebrow">Federal Experience</div>
+    <h2 class="h2" id="exp-h2">Doing business with the Department of Defense and the Department of the Interior.</h2>
+    <p class="lede">Oakline manages construction and facility maintenance work for federal agencies as the contractor of record, with <strong id="exp-total">$677,000+</strong> in federal awards to date. Every contract is firm-fixed-price, won in open competition, and performed by a qualified local contractor under Oakline's management.</p>
+    <div class="exp-grid reveal" id="exp-grid"></div>
+    <p class="footnote">Oakline Capital Partners LLC, UEI ERZJQ9KLY2D1, is the contractor of record on each engagement shown.</p>
   </div>
 </section>
 
@@ -519,8 +588,8 @@
     <h2 class="h2">Federal departments, military commands, and the Kansas City metro.</h2>
     <p class="lede">Oakline monitors every solicitation these agencies release in its registered trades, and bids the ones a local contractor can win on price and performance.</p>
     <div class="agency-tier reveal">
-      <div class="tier-label">Awarded by</div>
-      <div class="agency-grid" id="agencies-awarded"></div>
+      <div class="tier-label">Doing business with</div>
+      <div class="agency-grid" id="agencies-customers"></div>
     </div>
     <div class="agency-tier reveal">
       <div class="tier-label">In our active pipeline</div>
@@ -539,11 +608,11 @@
 <section id="contracting">
   <div class="container">
     <div class="eyebrow">Government Contracting</div>
-    <h2 class="h2">A project-manager prime. One accountable point of contact.</h2>
-    <p class="lede">Agencies get a registered, responsive prime contractor that answers for the whole job. Contractors get steady government work without the paperwork, the portals, or the pricing games.</p>
+    <h2 class="h2">Project manager for the federal government. One accountable point of contact.</h2>
+    <p class="lede">Agencies get a registered, responsive federal contractor that answers for the whole job. Contractors get steady government work without the paperwork, the portals, or the pricing games.</p>
     <div class="contracting-grid reveal">
       <div class="prose">
-        <p>Oakline Capital Partners supports federal, state and local agencies through <strong>contract management, project coordination, facilities support and subcontractor-driven execution</strong>. We hold the contract, the schedule, the compliance record and the invoice. Licensed, insured trade partners in the community where the work sits perform it.</p>
+        <p>Oakline Capital Partners provides <strong>construction and facility maintenance management for the federal government</strong>, and for state and local agencies: contract management, project coordination, facilities support and subcontractor-driven execution. We hold the contract, the schedule, the compliance record and the invoice. Licensed, insured trade partners in the community where the work sits perform it.</p>
         <p>Our lanes are the trades agencies buy every year: <strong>electrical, mechanical and HVAC, roofing, painting, flooring, concrete and masonry, site work and paving</strong>; <strong>janitorial, grounds, snow and ice, waste and equipment maintenance</strong>; and <strong>specialized freight, freight arrangement and warehousing</strong>. Twenty-three NAICS codes on an active SAM.gov registration.</p>
         <p>Headquartered in the Kansas City metro and performing nationwide, from the Naval Research Laboratory in Washington, DC to Hill Air Force Base in Utah.</p>
         <p style="margin-top:24px;"><a href="#contact" class="btn btn-navy">Start a Conversation</a></p>
@@ -555,13 +624,17 @@
         <div class="step"><div class="step-num">04</div><div class="step-title">Deliver</div><div class="step-desc">Kickoff, safety plan, schedule, submittals, inspections, invoicing and closeout, managed by Oakline end to end.</div></div>
       </div>
     </div>
-    <div class="how reveal">
-      <div class="how-title"><small>How we work</small>Systems do the searching. People do the work.</div>
+    <div class="how reveal" id="ai-native">
+      <div class="how-title"><small>AI-Native, by design</small>Agentic systems do the searching, the screening and the paperwork. People do the work.
+        <p class="how-sub">Oakline was built as an <strong>AI-native federal contractor</strong>. Software agents run the parts of government contracting that are repetitive and rule-bound, so our people spend their time where judgment and relationships decide the outcome: on the phone with contractors, and on the requirement with contracting officers. That is our advantage over a conventional contractor.</p>
+      </div>
       <div class="how-grid">
-        <div class="how-item"><strong>24/7 opportunity monitoring</strong><span>Our own software watches SAM.gov and the state and local portals around the clock, so no solicitation in our trades slips past.</span></div>
-        <div class="how-item"><strong>Deterministic screening</strong><span>Set-aside, bonding, insurance and NAICS rules are checked by code, the same way every time, before a bid decision is made.</span></div>
-        <div class="how-item"><strong>Phone-first sourcing</strong><span>We call contractors and talk through the scope. A quote is banked only after the conditions behind it are understood.</span></div>
-        <div class="how-item"><strong>One accountable prime</strong><span>Oakline holds the contract, the compliance obligations and the Government relationship. The contractor holds the tools.</span></div>
+        <div class="how-item"><strong>Every notice, every day</strong><span>Agents read each federal, state and local solicitation in our 23 NAICS codes, nationwide, the day it posts. Most contractors see a fraction of the market. We see all of it.</span></div>
+        <div class="how-item"><strong>Decisions in hours, not weeks</strong><span>Eligibility, set-aside, bonding, insurance timing and scope are screened by code, the same way every time. The bid decision takes hours, and the runway goes to sourcing the right contractor.</span></div>
+        <div class="how-item"><strong>Priced against the public record</strong><span>Before a price goes out it is checked against federal award history and the expected field of competitors. We price to win, not to guess.</span></div>
+        <div class="how-item"><strong>Lean by construction</strong><span>No proposal department and no layers of overhead. The Government gets a sharper price, and the contractor who performs the work gets a fair one.</span></div>
+        <div class="how-item"><strong>A system that learns</strong><span>Every bid, outcome and lesson is recorded and scored before the next one. The process gets sharper with each cycle instead of starting over.</span></div>
+        <div class="how-item"><strong>People where they matter</strong><span>Contractors are called, not blasted. Scope, site conditions and price are talked through before a quote is banked, and one accountable contractor answers to the Government.</span></div>
       </div>
     </div>
   </div>
@@ -780,7 +853,7 @@
     <div class="footer-col">
       <h4>Company</h4>
       <a href="#contracting">Government Contracting</a>
-      <a href="#wins">Our Wins</a>
+      <a href="#experience">Federal Experience</a>
       <a href="#capabilities">Capabilities &amp; NAICS</a>
       <a href="#logistics">Commercial Logistics</a>
     </div>
@@ -806,12 +879,11 @@
 <!-- FEED:BEGIN -->
 <script type="application/json" id="site-feed">
 {
- "generated_at": "2026-12-30T00:47:19-06:00",
+ "generated_at": "2026-12-30T07:17:17-06:00",
  "totals": {
-  "open_solicitations": 129,
+  "open_solicitations": 141,
   "agencies": 14,
-  "states": 38,
-  "awards": 3,
+  "states": 39,
   "awarded_value": 677834.8,
   "contractors_on_file": 1203,
   "contractor_states": 46
@@ -842,14 +914,6 @@
    "lane": "facilities"
   },
   {
-   "title": "MEVE Solid Waste Removal",
-   "agency": "Department of the Interior",
-   "sub_agency": "National Park Service",
-   "due": "2026-12-30",
-   "state": "CO",
-   "lane": "facilities"
-  },
-  {
    "title": "Air Conditioner Repair",
    "agency": "Department of Defense",
    "sub_agency": "U.S. Air Force",
@@ -866,19 +930,19 @@
    "lane": "facilities"
   },
   {
+   "title": "FY27 | Diesel Generator Service, Bridge (1x)",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2026-12-31",
+   "state": "NY",
+   "lane": "facilities"
+  },
+  {
    "title": "SFO Fort Macon Sewage Lift Station and Leach Field Remediation",
    "agency": "Department of Homeland Security",
    "sub_agency": "",
    "due": "2026-12-31",
    "state": "NC",
-   "lane": "construction"
-  },
-  {
-   "title": "Removal of Navigational aids",
-   "agency": "Department of Homeland Security",
-   "sub_agency": "",
-   "due": "2026-12-31",
-   "state": "FL",
    "lane": "construction"
   },
   {
@@ -914,14 +978,6 @@
    "lane": "facilities"
   },
   {
-   "title": "Kootenai NF Supervisors Office Snow Removal",
-   "agency": "Department of Agriculture",
-   "sub_agency": "",
-   "due": "2027-01-04",
-   "state": "MT",
-   "lane": "facilities"
-  },
-  {
    "title": "Coast Guard Base Miami Beach 100ton crane rental with operator",
    "agency": "Department of Homeland Security",
    "sub_agency": "",
@@ -941,7 +997,7 @@
    "title": "Portable Toilet and Handwashing Station Rentals (Tinian)",
    "agency": "Department of Defense",
    "sub_agency": "U.S. Air Force",
-   "due": "2027-01-04",
+   "due": "2027-01-05",
    "state": "MP",
    "lane": "facilities"
   },
@@ -952,22 +1008,6 @@
    "due": "2027-01-05",
    "state": "MO",
    "lane": "construction"
-  },
-  {
-   "title": "FY 2027 Walk-In Tree Cooler Repair and System Upgr",
-   "agency": "Department of the Interior",
-   "sub_agency": "Bureau of Land Management",
-   "due": "2027-01-05",
-   "state": "",
-   "lane": "construction"
-  },
-  {
-   "title": "Flathead National Forest North Fork Cabin Plowing",
-   "agency": "Department of Agriculture",
-   "sub_agency": "",
-   "due": "2027-01-05",
-   "state": "MT",
-   "lane": "facilities"
   },
   {
    "title": "Paint Removal and Repainting DOT-107A Flask, Per attachments",
@@ -1034,11 +1074,27 @@
    "lane": "logistics"
   },
   {
-   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor",
+   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor - Amend 0001 is to respond…",
    "agency": "Department of the Interior",
    "sub_agency": "Bureau of Reclamation",
    "due": "2027-01-06",
    "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Fort Bliss Blanket Purchase Agreement for Portable Latrine and Hand-Wash Station",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-06",
+   "state": "TX",
+   "lane": "facilities"
+  },
+  {
+   "title": "MEVE Solid Waste Removal",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2027-01-06",
+   "state": "CO",
    "lane": "facilities"
   },
   {
@@ -1090,28 +1146,12 @@
    "lane": "construction"
   },
   {
-   "title": "Estes Janitorial Service",
-   "agency": "Department of the Interior",
-   "sub_agency": "Bureau of Reclamation",
-   "due": "2027-01-07",
-   "state": "CO",
-   "lane": "facilities"
-  },
-  {
    "title": "Janitorial Services - Ava",
    "agency": "State of Missouri",
    "sub_agency": "",
    "due": "2027-01-08",
    "state": "MO",
    "lane": "facilities"
-  },
-  {
-   "title": "SCIF Computer Raised Floor Tile Replacement",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Air Force",
-   "due": "2027-01-08",
-   "state": "CA",
-   "lane": "construction"
   },
   {
    "title": "Damen Building Dual Sump Pump and Control System",
@@ -1178,6 +1218,14 @@
    "lane": "construction"
   },
   {
+   "title": "Snow removal services for Pueblo WFO",
+   "agency": "Department of Commerce",
+   "sub_agency": "",
+   "due": "2027-01-11",
+   "state": "CO",
+   "lane": "facilities"
+  },
+  {
    "title": "Kuwait Excess Property Management Services including MHE Maintenance and Custodial…",
    "agency": "Department of Defense",
    "sub_agency": "Defense Logistics Agency",
@@ -1242,6 +1290,30 @@
    "lane": "facilities"
   },
   {
+   "title": "MoDOT Statewide Tow Type Asphalt Pavers",
+   "agency": "State of Missouri",
+   "sub_agency": "",
+   "due": "2027-01-12",
+   "state": "MO",
+   "lane": "construction"
+  },
+  {
+   "title": "FY 2027 Walk-In Tree Cooler Repair and System Upgr",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Land Management",
+   "due": "2027-01-12",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "Kootenai NF Supervisors Office Snow Removal",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-12",
+   "state": "MT",
+   "lane": "facilities"
+  },
+  {
    "title": "National Park Service - Nuclear Lake Dam Repairs",
    "agency": "Department of the Interior",
    "sub_agency": "National Park Service",
@@ -1299,11 +1371,7 @@
   }
  ],
  "agencies": {
-  "awarded_by": [
-   {
-    "name": "Department of the Interior",
-    "unit": "National Park Service"
-   },
+  "customers": [
    {
     "name": "U.S. Air Force",
     "unit": "Air Force Sustainment Center"
@@ -1311,16 +1379,20 @@
    {
     "name": "U.S. Navy",
     "unit": "Naval Research Laboratory"
+   },
+   {
+    "name": "National Park Service",
+    "unit": "Department of the Interior"
    }
   ],
   "pipeline": [
    {
     "name": "Department of Defense",
-    "count": 65
+    "count": 72
    },
    {
     "name": "Department of the Interior",
-    "count": 20
+    "count": 22
    },
    {
     "name": "Department of Agriculture",
@@ -1328,7 +1400,7 @@
    },
    {
     "name": "Department of Veterans Affairs",
-    "count": 10
+    "count": 11
    },
    {
     "name": "Department of Homeland Security",
@@ -1337,6 +1409,10 @@
    {
     "name": "General Services Administration",
     "count": 3
+   },
+   {
+    "name": "Department of Commerce",
+    "count": 2
    },
    {
     "name": "Department of State",
@@ -1351,10 +1427,6 @@
     "count": 2
    },
    {
-    "name": "Department of Commerce",
-    "count": 1
-   },
-   {
     "name": "Department of the Treasury",
     "count": 1
    }
@@ -1367,40 +1439,28 @@
  },
  "wins": [
   {
-   "contract_number": "140D0427P0369",
-   "title": "Iwo Jima Memorial Walkway Light Installation",
-   "agency": "Department of the Interior",
-   "sub_agency": "National Park Service",
-   "award_value": 40422.0,
-   "pop_start": "2026-10-27",
-   "pop_end": "2027-01-30",
-   "place": "Arlington, VA",
-   "naics_code": "238210",
-   "blurb": "Installation of walkway lighting at the U.S. Marine Corps War Memorial in Arlington, Virginia, for the National Park Service, awarded through the Interior Business Center."
-  },
-  {
-   "contract_number": "FA822227CB002",
-   "title": "Winter Snow and Ice Removal, 309th Software Engineering Group",
+   "department": "Department of Defense",
    "agency": "U.S. Air Force",
    "sub_agency": "Air Force Sustainment Center",
-   "award_value": 125000.0,
-   "pop_start": "2026-11-01",
-   "pop_end": "2027-03-31",
    "place": "Hill Air Force Base, UT",
-   "naics_code": "561730",
-   "blurb": "Snow and ice removal for sidewalks and building entrances across 17 buildings at Hill Air Force Base, Utah: a base winter plus four option winters, performed to the Service Contract Act."
+   "lane": "facilities",
+   "work": "Facility maintenance: multi-year snow and ice removal for sidewalks and building entrances across a 17-building software-engineering campus, performed to the Service Contract Act."
   },
   {
-   "contract_number": "N0017327P1905",
-   "title": "Air Compressor Relocation, Building 65",
+   "department": "Department of Defense",
    "agency": "U.S. Navy",
    "sub_agency": "Naval Research Laboratory",
-   "award_value": 512412.8,
-   "pop_start": "2026-11-20",
-   "pop_end": "2027-03-05",
    "place": "Washington, DC",
-   "naics_code": "238210",
-   "blurb": "Relocation of two industrial air compressors from Building 65 into a new purpose-built equipment enclosure at the Naval Research Laboratory: structure, electrical, plumbing, rigging and fire-alarm extension under one firm-fixed-price contract."
+   "lane": "construction",
+   "work": "Mechanical and electrical construction: relocation of industrial compressed-air equipment into a new purpose-built enclosure, with structure, power, plumbing, rigging and fire-alarm extension under one firm-fixed-price contract."
+  },
+  {
+   "department": "Department of the Interior",
+   "agency": "National Park Service",
+   "sub_agency": "",
+   "place": "Arlington, VA",
+   "lane": "construction",
+   "work": "Electrical construction: walkway lighting installation at the U.S. Marine Corps War Memorial in Arlington, Virginia, awarded through the Interior Business Center."
   }
  ],
  "naics": {
@@ -1568,11 +1628,17 @@
     if (n === 1) return 'tomorrow';
     return 'in ' + n + ' days';
   }
-  function fmtMoney(n) {
+  function fmtMoneyPlus(n) {
+    // A general figure, never the exact total: floor to the thousand, then a plus sign.
     n = Number(n) || 0;
-    return '$' + Math.round(n).toLocaleString('en-US');
+    return '$' + (Math.floor(n / 1000) * 1000).toLocaleString('en-US') + '+';
   }
-  function fmtInt(n) { return (Number(n) || 0).toLocaleString('en-US'); }
+  function joinAnd(list) {
+    if (list.length < 2) return list.join('');
+    if (list.length === 2) return list[0] + ' and ' + list[1];
+    return list.slice(0, -1).join(', ') + ', and ' + list[list.length - 1];
+  }
+  function fmtInt(n) { return Math.round(Number(n) || 0).toLocaleString('en-US'); }
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var LANE_LABEL = { construction: 'Construction & Trades', facilities: 'Facilities & Services', logistics: 'Logistics & Freight' };
 
@@ -1584,8 +1650,8 @@
     if (!f) return;
     renderUpdated(f);
     renderStats(f);
-    renderAwardedBy(f);
-    renderWins(f);
+    renderCustomers(f);
+    renderExperience(f);
     renderAgencies(f);
     renderNaics(f);
     renderSam(f);
@@ -1601,7 +1667,8 @@
   // Stats: count-up on first reveal.
   var statsDone = false;
   function renderStats(f) {
-    var t = f.totals || {};
+    var t = Object.assign({}, f.totals || {});
+    if (f.naics && f.naics.count) t.naics_count = f.naics.count;
     var tiles = document.querySelectorAll('[data-stat]');
     tiles.forEach(function (el) {
       var key = el.getAttribute('data-stat');
@@ -1624,7 +1691,7 @@
   }
   function formatStat(el, v) {
     var fmt = el.getAttribute('data-format');
-    if (fmt === 'money') return fmtMoney(v);
+    if (fmt === 'money-plus') return fmtMoneyPlus(v);
     if (fmt === 'plus') return fmtInt(Math.floor(v / 100) * 100) + '+';
     return fmtInt(v);
   }
@@ -1640,10 +1707,10 @@
     requestAnimationFrame(step);
   }
 
-  function renderAwardedBy(f) {
-    var row = document.getElementById('awarded-row');
-    var list = (f.agencies && f.agencies.awarded_by) || [];
-    var html = '<span class="awarded-label">Awarded by</span>';
+  function renderCustomers(f) {
+    var row = document.getElementById('customers-row');
+    var list = (f.agencies && f.agencies.customers) || [];
+    var html = '<span class="awarded-label">Doing business with</span>';
     list.forEach(function (a) {
       html += '<div class="seal"><div class="seal-mark" aria-hidden="true">&#9733;</div><div><div class="seal-name">' + escHtml(a.name) + '</div>' +
         (a.unit ? '<div class="seal-unit">' + escHtml(a.unit) + '</div>' : '') + '</div></div>';
@@ -1651,7 +1718,7 @@
     row.innerHTML = html;
     var trust = document.getElementById('hero-trust');
     if (list.length) {
-      var t = '<span class="label">Awarded by</span>';
+      var t = '<span class="label">Doing business with</span>';
       list.forEach(function (a, i) {
         t += (i ? '<span class="sep"></span>' : '') + '<span>' + escHtml(a.name) + '</span>';
       });
@@ -1659,30 +1726,35 @@
     }
   }
 
-  function renderWins(f) {
-    var grid = document.getElementById('wins-grid');
+  // Federal experience: the departments Oakline does business with and the work
+  // performed. No contract numbers, no per-contract values, no award count.
+  function renderExperience(f) {
     var wins = f.wins || [];
-    grid.innerHTML = wins.map(function (w) {
-      var period = w.pop_start ? fmtDate(w.pop_start) + (w.pop_end ? ' – ' + fmtDate(w.pop_end) : '') : '';
-      return '<article class="win">' +
-        '<div class="win-top"><span class="win-contract">' + escHtml(w.contract_number) + '</span><span class="badge-prime">Prime contractor</span></div>' +
-        '<div class="win-agency">' + escHtml(w.agency) + (w.sub_agency ? ' &middot; ' + escHtml(w.sub_agency) : '') + '</div>' +
-        '<h3 class="win-title">' + escHtml(w.title) + '</h3>' +
-        '<div class="win-value">' + escHtml(fmtMoney(w.award_value)) + '</div>' +
-        '<div class="win-meta">' +
-          '<div><span>Place</span><b>' + escHtml(w.place || '') + '</b></div>' +
-          '<div><span>NAICS</span><b>' + escHtml(w.naics_code || '') + '</b></div>' +
-          '<div style="grid-column:1/-1"><span>Period of performance</span><b>' + escHtml(period) + '</b></div>' +
-        '</div>' +
-        '<p class="win-blurb">' + escHtml(w.blurb || '') + '</p>' +
+    var depts = [];
+    wins.forEach(function (w) { if (w.department && depts.indexOf(w.department) < 0) depts.push(w.department); });
+    if (depts.length) {
+      document.getElementById('exp-h2').textContent = 'Doing business with ' + joinAnd(depts.map(function (d) { return 'the ' + d; })) + '.';
+    }
+    var total = document.getElementById('exp-total');
+    if (f.totals && f.totals.awarded_value) total.textContent = fmtMoneyPlus(f.totals.awarded_value);
+    document.getElementById('exp-grid').innerHTML = wins.map(function (w) {
+      var tags = '';
+      if (w.place) tags += '<span class="exp-tag place">' + escHtml(w.place) + '</span>';
+      if (w.lane) tags += '<span class="exp-tag">' + escHtml(LANE_LABEL[w.lane] || w.lane) + '</span>';
+      return '<article class="exp">' +
+        '<div class="exp-dept">' + escHtml(w.department || 'Federal') + '</div>' +
+        '<h3 class="exp-agency">' + escHtml(w.agency) + '</h3>' +
+        (w.sub_agency ? '<div class="exp-unit">' + escHtml(w.sub_agency) + '</div>' : '') +
+        (tags ? '<div class="exp-meta">' + tags + '</div>' : '') +
+        '<p class="exp-work">' + escHtml(w.work || '') + '</p>' +
       '</article>';
     }).join('');
   }
 
   function renderAgencies(f) {
     var ag = f.agencies || {};
-    document.getElementById('agencies-awarded').innerHTML = (ag.awarded_by || []).map(function (a) {
-      return '<div class="agency awarded"><div class="agency-name">' + escHtml(a.name) + (a.unit ? '<span class="agency-unit">' + escHtml(a.unit) + '</span>' : '') + '</div><span class="agency-count">Awarded</span></div>';
+    document.getElementById('agencies-customers').innerHTML = (ag.customers || []).map(function (a) {
+      return '<div class="agency customer"><div class="agency-name">' + escHtml(a.name) + (a.unit ? '<span class="agency-unit">' + escHtml(a.unit) + '</span>' : '') + '</div><span class="agency-count">Customer</span></div>';
     }).join('');
     document.getElementById('agencies-pipeline').innerHTML = (ag.pipeline || []).map(function (a) {
       return '<div class="agency"><div class="agency-name">' + escHtml(a.name) + '</div>' +

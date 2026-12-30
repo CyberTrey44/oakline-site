@@ -1,10 +1,9 @@
 {
- "generated_at": "2026-12-30T00:47:19-06:00",
+ "generated_at": "2026-12-30T07:17:17-06:00",
  "totals": {
-  "open_solicitations": 129,
+  "open_solicitations": 141,
   "agencies": 14,
-  "states": 38,
-  "awards": 3,
+  "states": 39,
   "awarded_value": 677834.8,
   "contractors_on_file": 1203,
   "contractor_states": 46
@@ -35,14 +34,6 @@
    "lane": "facilities"
   },
   {
-   "title": "MEVE Solid Waste Removal",
-   "agency": "Department of the Interior",
-   "sub_agency": "National Park Service",
-   "due": "2026-12-30",
-   "state": "CO",
-   "lane": "facilities"
-  },
-  {
    "title": "Air Conditioner Repair",
    "agency": "Department of Defense",
    "sub_agency": "U.S. Air Force",
@@ -59,19 +50,19 @@
    "lane": "facilities"
   },
   {
+   "title": "FY27 | Diesel Generator Service, Bridge (1x)",
+   "agency": "Department of Veterans Affairs",
+   "sub_agency": "",
+   "due": "2026-12-31",
+   "state": "NY",
+   "lane": "facilities"
+  },
+  {
    "title": "SFO Fort Macon Sewage Lift Station and Leach Field Remediation",
    "agency": "Department of Homeland Security",
    "sub_agency": "",
    "due": "2026-12-31",
    "state": "NC",
-   "lane": "construction"
-  },
-  {
-   "title": "Removal of Navigational aids",
-   "agency": "Department of Homeland Security",
-   "sub_agency": "",
-   "due": "2026-12-31",
-   "state": "FL",
    "lane": "construction"
   },
   {
@@ -107,14 +98,6 @@
    "lane": "facilities"
   },
   {
-   "title": "Kootenai NF Supervisors Office Snow Removal",
-   "agency": "Department of Agriculture",
-   "sub_agency": "",
-   "due": "2027-01-04",
-   "state": "MT",
-   "lane": "facilities"
-  },
-  {
    "title": "Coast Guard Base Miami Beach 100ton crane rental with operator",
    "agency": "Department of Homeland Security",
    "sub_agency": "",
@@ -134,7 +117,7 @@
    "title": "Portable Toilet and Handwashing Station Rentals (Tinian)",
    "agency": "Department of Defense",
    "sub_agency": "U.S. Air Force",
-   "due": "2027-01-04",
+   "due": "2027-01-05",
    "state": "MP",
    "lane": "facilities"
   },
@@ -145,22 +128,6 @@
    "due": "2027-01-05",
    "state": "MO",
    "lane": "construction"
-  },
-  {
-   "title": "FY 2027 Walk-In Tree Cooler Repair and System Upgr",
-   "agency": "Department of the Interior",
-   "sub_agency": "Bureau of Land Management",
-   "due": "2027-01-05",
-   "state": "",
-   "lane": "construction"
-  },
-  {
-   "title": "Flathead National Forest North Fork Cabin Plowing",
-   "agency": "Department of Agriculture",
-   "sub_agency": "",
-   "due": "2027-01-05",
-   "state": "MT",
-   "lane": "facilities"
   },
   {
    "title": "Paint Removal and Repainting DOT-107A Flask, Per attachments",
@@ -227,11 +194,27 @@
    "lane": "logistics"
   },
   {
-   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor",
+   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor - Amend 0001 is to respond…",
    "agency": "Department of the Interior",
    "sub_agency": "Bureau of Reclamation",
    "due": "2027-01-06",
    "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Fort Bliss Blanket Purchase Agreement for Portable Latrine and Hand-Wash Station",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-06",
+   "state": "TX",
+   "lane": "facilities"
+  },
+  {
+   "title": "MEVE Solid Waste Removal",
+   "agency": "Department of the Interior",
+   "sub_agency": "National Park Service",
+   "due": "2027-01-06",
+   "state": "CO",
    "lane": "facilities"
   },
   {
@@ -283,28 +266,12 @@
    "lane": "construction"
   },
   {
-   "title": "Estes Janitorial Service",
-   "agency": "Department of the Interior",
-   "sub_agency": "Bureau of Reclamation",
-   "due": "2027-01-07",
-   "state": "CO",
-   "lane": "facilities"
-  },
-  {
    "title": "Janitorial Services - Ava",
    "agency": "State of Missouri",
    "sub_agency": "",
    "due": "2027-01-08",
    "state": "MO",
    "lane": "facilities"
-  },
-  {
-   "title": "SCIF Computer Raised Floor Tile Replacement",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Air Force",
-   "due": "2027-01-08",
-   "state": "CA",
-   "lane": "construction"
   },
   {
    "title": "Damen Building Dual Sump Pump and Control System",
@@ -371,6 +338,14 @@
    "lane": "construction"
   },
   {
+   "title": "Snow removal services for Pueblo WFO",
+   "agency": "Department of Commerce",
+   "sub_agency": "",
+   "due": "2027-01-11",
+   "state": "CO",
+   "lane": "facilities"
+  },
+  {
    "title": "Kuwait Excess Property Management Services including MHE Maintenance and Custodial…",
    "agency": "Department of Defense",
    "sub_agency": "Defense Logistics Agency",
@@ -435,6 +410,30 @@
    "lane": "facilities"
   },
   {
+   "title": "MoDOT Statewide Tow Type Asphalt Pavers",
+   "agency": "State of Missouri",
+   "sub_agency": "",
+   "due": "2027-01-12",
+   "state": "MO",
+   "lane": "construction"
+  },
+  {
+   "title": "FY 2027 Walk-In Tree Cooler Repair and System Upgr",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Land Management",
+   "due": "2027-01-12",
+   "state": "",
+   "lane": "construction"
+  },
+  {
+   "title": "Kootenai NF Supervisors Office Snow Removal",
+   "agency": "Department of Agriculture",
+   "sub_agency": "",
+   "due": "2027-01-12",
+   "state": "MT",
+   "lane": "facilities"
+  },
+  {
    "title": "National Park Service - Nuclear Lake Dam Repairs",
    "agency": "Department of the Interior",
    "sub_agency": "National Park Service",
@@ -492,11 +491,7 @@
   }
  ],
  "agencies": {
-  "awarded_by": [
-   {
-    "name": "Department of the Interior",
-    "unit": "National Park Service"
-   },
+  "customers": [
    {
     "name": "U.S. Air Force",
     "unit": "Air Force Sustainment Center"
@@ -504,16 +499,20 @@
    {
     "name": "U.S. Navy",
     "unit": "Naval Research Laboratory"
+   },
+   {
+    "name": "National Park Service",
+    "unit": "Department of the Interior"
    }
   ],
   "pipeline": [
    {
     "name": "Department of Defense",
-    "count": 65
+    "count": 72
    },
    {
     "name": "Department of the Interior",
-    "count": 20
+    "count": 22
    },
    {
     "name": "Department of Agriculture",
@@ -521,7 +520,7 @@
    },
    {
     "name": "Department of Veterans Affairs",
-    "count": 10
+    "count": 11
    },
    {
     "name": "Department of Homeland Security",
@@ -530,6 +529,10 @@
    {
     "name": "General Services Administration",
     "count": 3
+   },
+   {
+    "name": "Department of Commerce",
+    "count": 2
    },
    {
     "name": "Department of State",
@@ -544,10 +547,6 @@
     "count": 2
    },
    {
-    "name": "Department of Commerce",
-    "count": 1
-   },
-   {
     "name": "Department of the Treasury",
     "count": 1
    }
@@ -560,40 +559,28 @@
  },
  "wins": [
   {
-   "contract_number": "140D0427P0369",
-   "title": "Iwo Jima Memorial Walkway Light Installation",
-   "agency": "Department of the Interior",
-   "sub_agency": "National Park Service",
-   "award_value": 40422.0,
-   "pop_start": "2026-10-27",
-   "pop_end": "2027-01-30",
-   "place": "Arlington, VA",
-   "naics_code": "238210",
-   "blurb": "Installation of walkway lighting at the U.S. Marine Corps War Memorial in Arlington, Virginia, for the National Park Service, awarded through the Interior Business Center."
-  },
-  {
-   "contract_number": "FA822227CB002",
-   "title": "Winter Snow and Ice Removal, 309th Software Engineering Group",
+   "department": "Department of Defense",
    "agency": "U.S. Air Force",
    "sub_agency": "Air Force Sustainment Center",
-   "award_value": 125000.0,
-   "pop_start": "2026-11-01",
-   "pop_end": "2027-03-31",
    "place": "Hill Air Force Base, UT",
-   "naics_code": "561730",
-   "blurb": "Snow and ice removal for sidewalks and building entrances across 17 buildings at Hill Air Force Base, Utah: a base winter plus four option winters, performed to the Service Contract Act."
+   "lane": "facilities",
+   "work": "Facility maintenance: multi-year snow and ice removal for sidewalks and building entrances across a 17-building software-engineering campus, performed to the Service Contract Act."
   },
   {
-   "contract_number": "N0017327P1905",
-   "title": "Air Compressor Relocation, Building 65",
+   "department": "Department of Defense",
    "agency": "U.S. Navy",
    "sub_agency": "Naval Research Laboratory",
-   "award_value": 512412.8,
-   "pop_start": "2026-11-20",
-   "pop_end": "2027-03-05",
    "place": "Washington, DC",
-   "naics_code": "238210",
-   "blurb": "Relocation of two industrial air compressors from Building 65 into a new purpose-built equipment enclosure at the Naval Research Laboratory: structure, electrical, plumbing, rigging and fire-alarm extension under one firm-fixed-price contract."
+   "lane": "construction",
+   "work": "Mechanical and electrical construction: relocation of industrial compressed-air equipment into a new purpose-built enclosure, with structure, power, plumbing, rigging and fire-alarm extension under one firm-fixed-price contract."
+  },
+  {
+   "department": "Department of the Interior",
+   "agency": "National Park Service",
+   "sub_agency": "",
+   "place": "Arlington, VA",
+   "lane": "construction",
+   "work": "Electrical construction: walkway lighting installation at the U.S. Marine Corps War Memorial in Arlington, Virginia, awarded through the Interior Business Center."
   }
  ],
  "naics": {
