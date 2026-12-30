@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:41:04-06:00",
+ "generated_at": "2026-12-30T00:47:19-06:00",
  "totals": {
   "open_solicitations": 129,
   "agencies": 14,
@@ -54,14 +54,6 @@
    "title": "Maintenance of the Aircraft Training Facility (ATF) at Plant 42",
    "agency": "Department of Defense",
    "sub_agency": "U.S. Air Force",
-   "due": "2026-12-31",
-   "state": "CA",
-   "lane": "facilities"
-  },
-  {
-   "title": "Jan",
-   "agency": "Department of the Interior",
-   "sub_agency": "Bureau of Land Management",
    "due": "2026-12-31",
    "state": "CA",
    "lane": "facilities"
@@ -201,14 +193,6 @@
    "due": "2027-01-05",
    "state": "PA",
    "lane": "construction"
-  },
-  {
-   "title": "Quarry Rock",
-   "agency": "State of Missouri",
-   "sub_agency": "",
-   "due": "2027-01-06",
-   "state": "MO",
-   "lane": "logistics"
   },
   {
    "title": "Upgrade Lightning Protection System for Munitions Railheads",
@@ -483,11 +467,27 @@
    "lane": "facilities"
   },
   {
-   "title": "CANY Provide Pumping of Frontcount",
+   "title": "CANY Front Country Vault Toilet Pumping Services",
    "agency": "Department of the Interior",
    "sub_agency": "National Park Service",
    "due": "2027-01-12",
    "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Trash Services for Maryville Treatment Center (MTC)",
+   "agency": "State of Missouri",
+   "sub_agency": "",
+   "due": "2027-01-13",
+   "state": "MO",
+   "lane": "facilities"
+  },
+  {
+   "title": "NY051 - Oswego - Grounds Maintenance Services",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-13",
+   "state": "NY",
    "lane": "facilities"
   }
  ],
