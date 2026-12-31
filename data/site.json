@@ -1,24 +1,16 @@
 {
- "generated_at": "2026-12-30T17:45:05-06:00",
+ "generated_at": "2026-12-31T09:23:42-06:00",
  "totals": {
-  "open_solicitations": 137,
+  "open_solicitations": 138,
   "agencies": 14,
-  "states": 38,
+  "states": 40,
   "awarded_value": 677834.8,
   "contractors_on_file": 1203,
   "contractor_states": 46
  },
  "solicitations": [
   {
-   "title": "Maintenance of the Aircraft Training Facility (ATF) at Plant 42",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Air Force",
-   "due": "2026-12-31",
-   "state": "CA",
-   "lane": "facilities"
-  },
-  {
-   "title": "FY27 | Diesel Generator Service, Bridge (1x)",
+   "title": "Diesel Generator Service, Bridge",
    "agency": "Department of Veterans Affairs",
    "sub_agency": "",
    "due": "2026-12-31",
@@ -98,14 +90,6 @@
    "lane": "construction"
   },
   {
-   "title": "Paint Removal and Repainting DOT-107A Flask, Per attachments",
-   "agency": "Department of Defense",
-   "sub_agency": "U.S. Navy",
-   "due": "2027-01-05",
-   "state": "FL",
-   "lane": "construction"
-  },
-  {
    "title": "USCGC Chena : Underground ruptured piping repair",
    "agency": "Department of Homeland Security",
    "sub_agency": "",
@@ -162,7 +146,7 @@
    "lane": "logistics"
   },
   {
-   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor - Amend 0001 is to respond…",
+   "title": "Inspection, Maintenance and Repair of Vertical Pumps and Motor - Amend 0002 is to provide…",
    "agency": "Department of the Interior",
    "sub_agency": "Bureau of Reclamation",
    "due": "2027-01-06",
@@ -183,6 +167,14 @@
    "sub_agency": "National Park Service",
    "due": "2027-01-06",
    "state": "CO",
+   "lane": "facilities"
+  },
+  {
+   "title": "Refractory & Insulation Maintenance JMTC Heat Treat Furnaces, Foundry Melt Furnaces and…",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-06",
+   "state": "IL",
    "lane": "facilities"
   },
   {
@@ -386,14 +378,6 @@
    "lane": "construction"
   },
   {
-   "title": "FY 2027 Walk-In Tree Cooler Repair and System Upgr",
-   "agency": "Department of the Interior",
-   "sub_agency": "Bureau of Land Management",
-   "due": "2027-01-12",
-   "state": "",
-   "lane": "construction"
-  },
-  {
    "title": "Kootenai NF Supervisors Office Snow Removal",
    "agency": "Department of Agriculture",
    "sub_agency": "",
@@ -458,6 +442,14 @@
    "lane": "facilities"
   },
   {
+   "title": "FY27 APOD Solid Waste (Fort Polk)",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-13",
+   "state": "LA",
+   "lane": "facilities"
+  },
+  {
    "title": "QPAC PM and ER",
    "agency": "Department of Defense",
    "sub_agency": "U.S. Army",
@@ -488,6 +480,14 @@
    "due": "2027-01-13",
    "state": "",
    "lane": "construction"
+  },
+  {
+   "title": "DLA San Diego Tents Installation",
+   "agency": "Department of Defense",
+   "sub_agency": "Defense Logistics Agency",
+   "due": "2027-01-13",
+   "state": "CA",
+   "lane": "construction"
   }
  ],
  "agencies": {
@@ -508,18 +508,18 @@
   "pipeline": [
    {
     "name": "Department of Defense",
-    "count": 68
+    "count": 69
    },
    {
     "name": "Department of the Interior",
-    "count": 22
-   },
-   {
-    "name": "Department of Agriculture",
-    "count": 11
+    "count": 21
    },
    {
     "name": "Department of Veterans Affairs",
+    "count": 12
+   },
+   {
+    "name": "Department of Agriculture",
     "count": 11
    },
    {
