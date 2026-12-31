@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:45:00-06:00",
+ "generated_at": "2026-12-31T10:23:55-06:00",
  "totals": {
   "open_solicitations": 138,
   "agencies": 14,
@@ -552,9 +552,18 @@
    }
   ],
   "local": [
-   "State of Missouri",
-   "City of Overland Park, Kansas",
-   "City of Blue Springs, Missouri"
+   {
+    "name": "State of Missouri",
+    "count": 5
+   },
+   {
+    "name": "City of Blue Springs, Missouri",
+    "count": 1
+   },
+   {
+    "name": "City of Overland Park, Kansas",
+    "count": 1
+   }
   ]
  },
  "wins": [
@@ -704,5 +713,9 @@
   "expires": "2027-10-23",
   "uei": "ERZJQ9KLY2D1",
   "cage": "15XH9"
+ },
+ "bonding": {
+  "single_project": 500000.0,
+  "aggregate": 1000000.0
  }
 }

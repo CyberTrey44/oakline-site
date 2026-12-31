@@ -95,8 +95,8 @@
     .brand-name { font-family: var(--serif); font-size: 21px; font-weight: 700; color: var(--navy-brand); letter-spacing: -0.01em; }
     .brand-cap { font-size: 8px; font-weight: 700; color: var(--navy-brand); letter-spacing: 0.24em; text-transform: uppercase; margin-top: 2px; }
     .brand-swoosh { width: 42px; height: 40px; flex-shrink: 0; }
-    .nav-links { display: flex; gap: 30px; list-style: none; }
-    .nav-links a { font-size: 14.5px; font-weight: 500; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+    .nav-links { display: flex; gap: 26px; list-style: none; }
+    .nav-links a { font-size: 14px; font-weight: 500; color: var(--muted); text-decoration: none; transition: color 0.2s; }
     .nav-links a:hover { color: var(--navy-brand); }
     .nav-cta { padding: 10px 18px; font-size: 13.5px; }
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 6px; }
@@ -337,6 +337,75 @@
     .footer-col a:hover { color: #fff; }
     .footer-bottom { max-width: var(--maxw); margin: 0 auto; padding: 20px 48px 28px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 12.5px; color: var(--on-dark-faint); }
 
+    /* ─── Kansas City metro ─────────────────────────────── */
+    #kansas-city { background: var(--veil-white); border-top: 1px solid var(--border-light); }
+    .kc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 36px; }
+    .kc-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 26px 28px; box-shadow: var(--shadow); }
+    .kc-card h3 { font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--text); margin-bottom: 14px; }
+    .kc-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .kc-chips li { font-size: 13px; font-weight: 600; color: var(--navy-brand); background: var(--blue-light); border: 1px solid #D5DFF0; padding: 6px 11px; border-radius: 999px; }
+    .kc-chips li.state { color: var(--red); background: var(--red-light); border-color: #F2B8C6; }
+    .kc-note { font-size: 13px; color: var(--muted-2); line-height: 1.6; }
+    .kc-card .star-list { gap: 12px; }
+    .kc-card .star-list li { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
+    .kc-card .star-list strong { color: var(--text); font-weight: 600; }
+
+    /* ─── Bonding band ──────────────────────────────────── */
+    #bonding { background: var(--navy-brand); color: var(--on-dark); padding: 64px 0; }
+    #bonding .h2 { color: #fff; }
+    #bonding .lede { color: var(--on-dark); margin-bottom: 0; }
+    #bonding .eyebrow { color: #FF8FA6; }
+    #bonding .eyebrow::before { background: #FF8FA6; }
+    .bond-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+    .bond-figs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .bond-fig { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius); padding: 22px 22px 18px; }
+    .bond-fig.wide { grid-column: 1 / -1; display: flex; align-items: center; gap: 18px; }
+    .bond-num { font-family: var(--serif); font-size: 34px; font-weight: 700; color: #fff; line-height: 1; letter-spacing: -0.02em; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+    .bond-fig.wide .bond-num { margin-bottom: 0; }
+    .bond-label { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-dark); line-height: 1.5; }
+    .bond-none { display: none; font-size: 15px; color: var(--on-dark); line-height: 1.7; }
+    .bond-points { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 28px; margin-top: 36px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .bond-points li { font-size: 14px; color: var(--on-dark); line-height: 1.6; padding-left: 26px; position: relative; }
+    .bond-points li::before { content: '\2605'; position: absolute; left: 0; top: 0; color: #FF8FA6; font-size: 14px; }
+    .bond-points strong { color: #fff; font-weight: 600; }
+
+    /* ─── Scale with Oakline ────────────────────────────── */
+    #scale { background: var(--veil-white); }
+    .scale-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 24px; }
+    .scale-card { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--navy-brand); border-radius: var(--radius); padding: 24px 24px 20px; box-shadow: var(--shadow); }
+    .scale-card:nth-child(2) { border-top-color: var(--red); }
+    .scale-card:nth-child(3) { border-top-color: var(--blue); }
+    .scale-step { font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+    .scale-card h3 { font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--text); margin-bottom: 12px; }
+    .scale-card ul { list-style: none; display: grid; gap: 8px; }
+    .scale-card li { font-size: 14.5px; color: var(--muted); line-height: 1.55; padding-left: 18px; position: relative; }
+    .scale-card li::before { content: ''; position: absolute; left: 0; top: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--red); }
+    .dba { display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: start; background: var(--navy); color: var(--on-dark); border-radius: 6px; padding: 26px 30px; margin-bottom: 24px; }
+    .dba-mark { width: 56px; height: 56px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.35); display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 20px; font-weight: 700; color: #fff; }
+    .dba p { font-size: 15px; line-height: 1.7; }
+    .dba strong { color: #fff; font-weight: 700; }
+    .ladder { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: #fff; }
+    .rung { padding: 18px 20px; border-right: 1px solid var(--border-light); }
+    .rung:last-child { border-right: none; }
+    .rung-n { font-family: var(--serif); font-size: 13px; font-weight: 700; color: var(--red); margin-bottom: 4px; }
+    .rung strong { display: block; font-size: 15px; color: var(--text); font-weight: 600; margin-bottom: 3px; }
+    .rung span { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+    /* ─── FAQ ───────────────────────────────────────────── */
+    #faq { background: var(--veil-tint); border-top: 1px solid var(--border-light); }
+    .faq-list { max-width: 860px; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; }
+    .faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; font-family: var(--serif); font-size: 17px; font-weight: 700; line-height: 1.35; color: var(--text); }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; font-family: var(--sans); font-size: 24px; font-weight: 400; color: var(--red); line-height: 1; transition: transform 0.2s; flex-shrink: 0; }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+    .faq-item[open] summary { border-bottom: 1px solid var(--border-light); }
+    .faq-body { padding: 16px 22px 20px; font-size: 15px; color: var(--muted); line-height: 1.7; }
+    .faq-body p + p { margin-top: 10px; }
+    .faq-body strong { color: var(--text); font-weight: 600; }
+    .faq-body a { color: var(--navy-brand); font-weight: 600; }
+    .faq-myth { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); background: var(--red-light); padding: 3px 8px; border-radius: 3px; margin-right: 10px; vertical-align: 2px; font-family: var(--sans); }
+
     /* ─── Motion ────────────────────────────────────────── */
     .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
     .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -348,6 +417,7 @@
     }
 
     /* ─── Responsive ────────────────────────────────────── */
+    @media (max-width: 1260px) { .nav-cta { display: none; } }
     @media (max-width: 1100px) {
       .stats-grid { grid-template-columns: repeat(3, 1fr); }
       .stat:nth-child(3) { border-right: none; }
@@ -356,6 +426,10 @@
       .cap-grid { grid-template-columns: 1fr; }
       .exp-grid { grid-template-columns: 1fr; max-width: 640px; }
       .checks.four { grid-template-columns: repeat(3, 1fr); }
+      .bond-points { grid-template-columns: 1fr; }
+      .ladder { grid-template-columns: 1fr 1fr; }
+      .rung:nth-child(2) { border-right: none; }
+      .rung:nth-child(n+3) { border-top: 1px solid var(--border-light); }
     }
     @media (max-width: 900px) {
       .container { padding: 0 24px; }
@@ -378,6 +452,12 @@
       .row, .row.three { grid-template-columns: 1fr; }
       .checks, .checks.two, .checks.four { grid-template-columns: 1fr 1fr; }
       .form-card { padding: 24px 20px; }
+      .kc-grid, .bond-grid, .scale-grid, .dba { grid-template-columns: 1fr; }
+      #bonding { padding: 48px 0; }
+      .ladder { grid-template-columns: 1fr; }
+      .rung, .rung:nth-child(2) { border-right: none; border-bottom: 1px solid var(--border-light); }
+      .rung:nth-child(n+3) { border-top: none; }
+      .rung:last-child { border-bottom: none; }
     }
     @media (max-width: 560px) {
       .stats-grid { grid-template-columns: 1fr 1fr; }
@@ -389,6 +469,10 @@
       .footer-inner { grid-template-columns: 1fr; }
       .slide-title { font-size: 21px; }
       .steps { grid-template-columns: 1fr; }
+      .bond-figs { grid-template-columns: 1fr; }
+      .bond-num { font-size: 30px; }
+      .faq-item summary { font-size: 16px; padding: 16px 18px; }
+      .faq-body { padding: 14px 18px 18px; }
       .hero-ctas .btn { width: 100%; }
       .hero-trust { gap: 8px; }
       .hero-trust .label { flex-basis: 100%; }
@@ -483,8 +567,10 @@
   <ul class="nav-links">
     <li><a href="#contracting">Contracting</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#kansas-city">Kansas City</a></li>
     <li><a href="#capabilities">Capabilities</a></li>
     <li><a href="#contractors">Contractors</a></li>
+    <li><a href="#faq">FAQ</a></li>
     <li><a href="#logistics">Logistics</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -496,8 +582,12 @@
 <div class="mobile-menu" id="mobileMenu">
   <a href="#contracting">Government Contracting</a>
   <a href="#experience">Federal Experience</a>
+  <a href="#kansas-city">Kansas City Metro</a>
   <a href="#capabilities">Capabilities &amp; NAICS</a>
+  <a href="#bonding">Bonding</a>
+  <a href="#scale">Scale with Oakline</a>
   <a href="#contractors">Join the Contractor Network</a>
+  <a href="#faq">FAQ</a>
   <a href="#logistics">Commercial Logistics</a>
   <a href="#contact">Contact</a>
 </div>
@@ -601,14 +691,45 @@
 <section id="agencies">
   <div class="container">
     <div class="eyebrow">Who We Work With</div>
-    <h2 class="h2">Federal departments, military commands, and the Kansas City metro.</h2>
+    <h2 class="h2">The federal departments and military commands in our pipeline.</h2>
     <p class="lede">Oakline monitors every solicitation these agencies release in its registered trades, and bids the ones a local contractor can win on price and performance.</p>
     <div class="agency-tier reveal">
       <div class="tier-label">In our active pipeline</div>
       <div class="agency-grid" id="agencies-pipeline"></div>
     </div>
-    <div class="agency-tier reveal">
-      <div class="tier-label">State &amp; local</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     KANSAS CITY METRO: STATE &amp; LOCAL
+═══════════════════════════════════════════════════════ -->
+<section id="kansas-city">
+  <div class="container">
+    <div class="eyebrow">Kansas City Metro</div>
+    <h2 class="h2">State and local work across the Kansas City metro.</h2>
+    <p class="lede">Oakline is headquartered in Raytown, in Jackson County, Missouri. The same system that reads SAM.gov every morning reads the metro's procurement portals, so a local contractor sees city, county and state work in its own trade without watching a dozen websites.</p>
+    <div class="kc-grid reveal">
+      <div class="kc-card">
+        <h3>Portals we monitor</h3>
+        <ul class="kc-chips" aria-label="Kansas City metro procurement portals Oakline monitors">
+          <li>Kansas City, Missouri</li><li>Jackson County</li><li>Clay County</li><li>Johnson County, Kansas</li>
+          <li>Wyandotte County / KCK</li><li>KCATA</li><li>Blue Springs</li><li>Raytown</li><li>Lee's Summit</li>
+          <li>Overland Park</li><li>Lenexa</li><li>Shawnee</li><li class="state">State of Missouri</li>
+        </ul>
+        <p class="kc-note">Oakline is a registered supplier with the State of Missouri. Coverage grows as portals are added, and the open local solicitations appear below as they post.</p>
+      </div>
+      <div class="kc-card">
+        <h3>What to expect on local work</h3>
+        <ul class="star-list">
+          <li><strong>Services first.</strong> Janitorial, grounds, snow and ice, hauling, facility repair and small construction: the work the metro buys every year, usually sized for one crew.</li>
+          <li><strong>Missouri prevailing wage.</strong> Public works over $75,000 pay the state prevailing wage for your trade and county. Quote at that rate; the wage order comes with the scope.</li>
+          <li><strong>Responsible-bidder rules.</strong> Some metro governments require a registered apprenticeship program, OSHA-30 supervision and drug testing on larger jobs. We tell you which apply before you quote.</li>
+          <li><strong>A local address helps.</strong> Many metro buys are small enough for one local crew, and a Kansas City contractor with clean work is hard to beat on them.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="agency-tier reveal" id="kc-live">
+      <div class="tier-label">Open now across the metro and the State of Missouri</div>
       <div class="agency-grid" id="agencies-local"></div>
     </div>
   </div>
@@ -677,6 +798,86 @@
         <div class="naics-list" id="naics-list"></div>
         <p class="naics-note">Capability statement and references available on request. Codes are verified against the live SAM.gov registration before any award.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     BONDING CAPACITY
+═══════════════════════════════════════════════════════ -->
+<section id="bonding">
+  <div class="container">
+    <div class="bond-grid reveal">
+      <div>
+        <div class="eyebrow">Bonding</div>
+        <h2 class="h2">Bonding capacity for federal and local construction.</h2>
+        <p class="lede">Federal construction over $150,000 requires performance and payment bonds, and most jobs between $35,000 and $150,000 require payment protection. Oakline holds a surety bonding line through the SBA Surety Bond Guarantee program, so a bond requirement is a line in our price, not a barrier to the job.</p>
+      </div>
+      <div>
+        <div class="bond-figs" id="bond-figs">
+          <div class="bond-fig"><div class="bond-num" id="bond-single">$500,000</div><div class="bond-label">Per project</div></div>
+          <div class="bond-fig"><div class="bond-num" id="bond-aggregate">$1,000,000</div><div class="bond-label">Bonded work at one time</div></div>
+          <div class="bond-fig wide"><div class="bond-num">SBA</div><div class="bond-label">Surety Bond Guarantee program, written through a licensed surety</div></div>
+        </div>
+        <p class="bond-none" id="bond-none">Bid, performance and payment bonds are arranged per project through Oakline's surety partner.</p>
+      </div>
+    </div>
+    <ul class="bond-points reveal">
+      <li><strong>Oakline posts the bonds.</strong> Bid, performance and payment bonds are arranged by Oakline as the contractor of record, with the premium carried in our price.</li>
+      <li><strong>You do not need a bonding line to work with us.</strong> Join, quote and perform without one. Where a job requires a subcontractor bond, the scope says so up front.</li>
+      <li><strong>The line grows with the record.</strong> Each bonded job completed raises what the surety will write next.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SCALE WITH OAKLINE (residential → government)
+═══════════════════════════════════════════════════════ -->
+<section id="scale">
+  <div class="container">
+    <div class="eyebrow">Scale With Oakline</div>
+    <h2 class="h2">Doing residential work today? Government work is the next step up, and you can take it with Oakline.</h2>
+    <p class="lede">The trade is the same. The customer, the paperwork and the pay rates change, and that is the part Oakline carries. A licensed, insured residential crew with clean work can perform federal and municipal jobs under our contract.</p>
+    <div class="scale-grid reveal">
+      <div class="scale-card">
+        <div class="scale-step">Step 1</div>
+        <h3>What you bring</h3>
+        <ul>
+          <li>A licensed, insured trade and a crew that shows up.</li>
+          <li>Your own tools, equipment and standards of workmanship.</li>
+          <li>Residential and light-commercial jobs you can show.</li>
+        </ul>
+      </div>
+      <div class="scale-card">
+        <div class="scale-step">Step 2</div>
+        <h3>What changes</h3>
+        <ul>
+          <li>A written scope and a fixed price before the work starts.</li>
+          <li>Prevailing wages for your crew and a one-page certified payroll each week.</li>
+          <li>A site with rules: badging, a safety plan, inspections and sign-offs.</li>
+          <li>Invoices on a schedule instead of a check at the door.</li>
+        </ul>
+      </div>
+      <div class="scale-card">
+        <div class="scale-step">Step 3</div>
+        <h3>What Oakline carries</h3>
+        <ul>
+          <li>The contract, the bonds and the Government relationship.</li>
+          <li>The bid, the proposal and every compliance question.</li>
+          <li>Payroll templates, submittals, scheduling and closeout.</li>
+          <li>Invoicing in the Government's systems and the follow-up.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="dba reveal">
+      <div class="dba-mark" aria-hidden="true">DB</div>
+      <p><strong>Prevailing wages on most government jobs.</strong> Federal construction over $2,000 pays Davis-Bacon wages, and federal service contracts over $2,500 pay Service Contract Act wages. The Department of Labor sets the rate for each trade and county, it is printed in the contract, and it is often higher than residential rates. Your crew is paid those rates, you submit a weekly certified payroll, and Oakline sends the wage schedule with every scope so your quote is right the first time.</p>
+    </div>
+    <div class="ladder reveal" aria-label="How a contractor scales with Oakline">
+      <div class="rung"><div class="rung-n">01</div><strong>Residential today</strong><span>Join the network. No fee, no SAM registration, no commitment.</span></div>
+      <div class="rung"><div class="rung-n">02</div><strong>First government job</strong><span>Perform a job in your trade under Oakline's contract, on a written scope.</span></div>
+      <div class="rung"><div class="rung-n">03</div><strong>Repeat work</strong><span>Recurring service contracts and repairs in your territory, priced to win.</span></div>
+      <div class="rung"><div class="rung-n">04</div><strong>A record you can carry</strong><span>Completed government work, references and a crew that knows the rules.</span></div>
     </div>
   </div>
 </section>
@@ -788,6 +989,58 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════════
+     FAQ: FEDERAL WORK, MYTHS AND FACTS
+═══════════════════════════════════════════════════════ -->
+<section id="faq">
+  <div class="container">
+    <div class="eyebrow">Straight Answers</div>
+    <h2 class="h2">What contractors have heard about federal work, and what is true.</h2>
+    <p class="lede">Most of what keeps good contractors away from government work is hearsay. Here is the record.</p>
+    <div class="faq-list reveal">
+      <details class="faq-item" name="faq" open>
+        <summary><span><span class="faq-myth">Myth</span>"Federal work takes forever to pay."</span></summary>
+        <div class="faq-body">
+          <p><strong>The Prompt Payment Act sets the clock.</strong> For most contracts the Government pays within 30 days of a proper invoice; construction progress payments are due in 14 days; and when the Government is late it owes interest automatically. Small-business prime contractors like Oakline are on an accelerated schedule with a 15-day goal, and the clause that passes accelerated payment through to small subcontractors is written into our subcontracts.</p>
+          <p>On Oakline's first monthly invoice at Hill Air Force Base, the Government accepted the invoice the day it was submitted and the payment office processed it overnight. You invoice Oakline on the schedule in your subcontract; Oakline carries the Government's invoicing systems and the follow-up.</p>
+        </div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"I need a SAM registration or a GSA schedule before I can touch government work."</span></summary>
+        <div class="faq-body"><p>Not as Oakline's subcontractor. Oakline holds the registration and the contract. To start you need a W-9, a certificate of insurance and, on some sites, a base-access form for your crew. When your own SAM registration makes sense, we walk you through it. It is free.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"Federal work is only for big companies."</span></summary>
+        <div class="faq-body"><p>Most of what Oakline bids is set aside for small businesses or sized for one crew: repair, maintenance and service work at a single site, priced firm-fixed. Oakline is a small business, and the crews that perform our work are local trade contractors, not national firms.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"The paperwork is impossible."</span></summary>
+        <div class="faq-body"><p>The paperwork is real and repetitive, which is why Oakline carries it. You see a written scope, a fixed price, a weekly certified payroll on prevailing-wage work and, on construction, a safety plan and daily report that we template for you. Proposals, bonds, submittal logs, Government invoicing and closeout are ours.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"Government jobs pay less than private work."</span></summary>
+        <div class="faq-body"><p>Federal construction over $2,000 pays Davis-Bacon prevailing wages and service contracts over $2,500 pay Service Contract Act wages: Department of Labor rates by trade and county, printed in the contract, often above residential rates. The price is firm before award, there is no pay-to-play, and changes to the scope are written and priced before the work changes.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"I need bonding and a big insurance program."</span></summary>
+        <div class="faq-body"><p>Oakline posts the bid, performance and payment bonds as the contractor of record. You are not asked for a bonding line to join the network or to quote; where a job requires a subcontractor bond, the scope says so. Insurance is the normal commercial program, general liability, auto and workers' compensation, at limits we tell you before you quote.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"The Government can cancel and leave me holding the bag."</span></summary>
+        <div class="faq-body"><p>A federal award obligates the money when it is signed, and a termination for the Government's convenience pays for the work performed and reasonable close-out costs. In practice awarded work is performed; scopes change through written modifications, not cancellations.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"I only do residential. They will never let me on a federal job."</span></summary>
+        <div class="faq-body"><p>The Government awards to Oakline, and Oakline chooses the crew. A licensed, insured residential contractor with clean work, a reliable crew and the trade license the job needs can perform under our contract, and the first job becomes a record you can use. See <a href="#scale">Scale with Oakline</a>.</p></div>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary><span><span class="faq-myth">Myth</span>"If I join the network, I am locked in."</span></summary>
+        <div class="faq-body"><p>Joining costs nothing and commits you to nothing. When a job matches your trade and territory we call, you quote it or pass, and your information is never shared.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
      COMMERCIAL LOGISTICS
 ═══════════════════════════════════════════════════════ -->
 <section id="logistics">
@@ -866,12 +1119,16 @@
       <h4>Company</h4>
       <a href="#contracting">Government Contracting</a>
       <a href="#experience">Federal Experience</a>
+      <a href="#kansas-city">Kansas City Metro</a>
       <a href="#capabilities">Capabilities &amp; NAICS</a>
+      <a href="#bonding">Bonding</a>
       <a href="#logistics">Commercial Logistics</a>
     </div>
     <div class="footer-col">
       <h4>Contractors</h4>
       <a href="#contractors">Join the network</a>
+      <a href="#scale">Scale with Oakline</a>
+      <a href="#faq">FAQ</a>
       <a href="#hero">What we are bidding</a>
       <a href="mailto:E3@oaklinecapitalp.com">E3@oaklinecapitalp.com</a>
     </div>
@@ -891,7 +1148,7 @@
 <!-- FEED:BEGIN -->
 <script type="application/json" id="site-feed">
 {
- "generated_at": "2026-12-31T09:45:00-06:00",
+ "generated_at": "2026-12-31T10:23:55-06:00",
  "totals": {
   "open_solicitations": 138,
   "agencies": 14,
@@ -1444,9 +1701,18 @@
    }
   ],
   "local": [
-   "State of Missouri",
-   "City of Overland Park, Kansas",
-   "City of Blue Springs, Missouri"
+   {
+    "name": "State of Missouri",
+    "count": 5
+   },
+   {
+    "name": "City of Blue Springs, Missouri",
+    "count": 1
+   },
+   {
+    "name": "City of Overland Park, Kansas",
+    "count": 1
+   }
   ]
  },
  "wins": [
@@ -1596,6 +1862,10 @@
   "expires": "2027-10-23",
   "uei": "ERZJQ9KLY2D1",
   "cage": "15XH9"
+ },
+ "bonding": {
+  "single_project": 500000.0,
+  "aggregate": 1000000.0
  }
 }
 </script>
@@ -1668,7 +1938,25 @@
     renderAgencies(f);
     renderNaics(f);
     renderSam(f);
+    renderBonding(f);
     ticker.load(f);
+  }
+
+  // Bonding band: the line in force comes from the feed as two numbers. With no
+  // line the figures hide and a one-line note takes their place; nothing is invented.
+  function fmtDollarsWhole(n) { return '$' + Math.round(Number(n) || 0).toLocaleString('en-US'); }
+  function renderBonding(f) {
+    var b = f.bonding || null;
+    var figs = document.getElementById('bond-figs');
+    var none = document.getElementById('bond-none');
+    if (!figs || !none) return;
+    if (!b || !b.single_project) { figs.style.display = 'none'; none.style.display = 'block'; return; }
+    figs.style.display = '';
+    none.style.display = 'none';
+    document.getElementById('bond-single').textContent = fmtDollarsWhole(b.single_project);
+    var agg = document.getElementById('bond-aggregate');
+    if (b.aggregate) { agg.textContent = fmtDollarsWhole(b.aggregate); agg.parentElement.style.display = ''; }
+    else { agg.parentElement.style.display = 'none'; }
   }
 
   function renderUpdated(f) {
@@ -1785,10 +2073,14 @@
         (isCustomer ? '<span class="agency-unit customer">&#9733; Customer</span>' : '') + '</div>' +
         (a.count ? '<span class="agency-count">' + escHtml(a.count) + ' open</span>' : '') + '</div>';
     }).join('');
+    // State and local entries render in the Kansas City section; each carries its open count.
     var local = ag.local || [];
     var localEl = document.getElementById('agencies-local');
-    localEl.innerHTML = local.map(function (n) {
-      return '<div class="agency local"><div class="agency-name">' + escHtml(n) + '</div><span class="agency-count local">Local</span></div>';
+    localEl.innerHTML = local.map(function (a) {
+      var name = typeof a === 'string' ? a : (a && a.name) || '';
+      var count = typeof a === 'object' && a ? Number(a.count) || 0 : 0;
+      var pill = count ? '<span class="agency-count">' + count + ' open</span>' : '<span class="agency-count local">Local</span>';
+      return '<div class="agency local"><div class="agency-name">' + escHtml(name) + '</div>' + pill + '</div>';
     }).join('');
     localEl.parentElement.style.display = local.length ? '' : 'none';
   }
