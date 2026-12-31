@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T10:23:55-06:00",
+ "generated_at": "2026-12-31T17:48:41-06:00",
  "totals": {
-  "open_solicitations": 138,
+  "open_solicitations": 135,
   "agencies": 14,
   "states": 40,
   "awarded_value": 677834.8,
@@ -9,30 +9,6 @@
   "contractor_states": 46
  },
  "solicitations": [
-  {
-   "title": "Diesel Generator Service, Bridge",
-   "agency": "Department of Veterans Affairs",
-   "sub_agency": "",
-   "due": "2026-12-31",
-   "state": "NY",
-   "lane": "facilities"
-  },
-  {
-   "title": "SFO Fort Macon Sewage Lift Station and Leach Field Remediation",
-   "agency": "Department of Homeland Security",
-   "sub_agency": "",
-   "due": "2026-12-31",
-   "state": "NC",
-   "lane": "construction"
-  },
-  {
-   "title": "Electrical Repair-Green River NWR-KY",
-   "agency": "Department of the Interior",
-   "sub_agency": "U.S. Fish and Wildlife Service",
-   "due": "2026-12-31",
-   "state": "KY",
-   "lane": "construction"
-  },
   {
    "title": "HVAC Quarterly Maintenance",
    "agency": "Department of Defense",
@@ -488,6 +464,30 @@
    "due": "2027-01-13",
    "state": "CA",
    "lane": "construction"
+  },
+  {
+   "title": "Crane/Material Handling Equipment Support Services at Fort Wainwright and Donnelly…",
+   "agency": "Department of Defense",
+   "sub_agency": "U.S. Army",
+   "due": "2027-01-13",
+   "state": "AK",
+   "lane": "construction"
+  },
+  {
+   "title": "Vault Latrine Pumping",
+   "agency": "Department of the Interior",
+   "sub_agency": "Bureau of Land Management",
+   "due": "2027-01-13",
+   "state": "",
+   "lane": "facilities"
+  },
+  {
+   "title": "Removal of Navigational aids",
+   "agency": "Department of Homeland Security",
+   "sub_agency": "",
+   "due": "2027-01-13",
+   "state": "FL",
+   "lane": "construction"
   }
  ],
  "agencies": {
@@ -512,19 +512,19 @@
    },
    {
     "name": "Department of the Interior",
-    "count": 21
-   },
-   {
-    "name": "Department of Veterans Affairs",
-    "count": 12
+    "count": 20
    },
    {
     "name": "Department of Agriculture",
     "count": 11
    },
    {
+    "name": "Department of Veterans Affairs",
+    "count": 11
+   },
+   {
     "name": "Department of Homeland Security",
-    "count": 6
+    "count": 5
    },
    {
     "name": "General Services Administration",
